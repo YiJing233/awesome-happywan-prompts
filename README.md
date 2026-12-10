@@ -16,8 +16,8 @@ A curated, community-maintained collection of production-tested **45-second mult
 | **HappyWan Prompt Grader & Auto-Upgrader** | Paste any 1-line prompt → scores 0–100 across 6 anti-drift rules and rewrites into a 3-act 15s–45s director script | [happywanprompt.com/en/grader](https://happywanprompt.com/en/grader) ([中文版](https://happywanprompt.com/zh/grader)) |
 | **Live Prompt Fine-Tuning Workbench** | Swap subjects, settings, camera choreography, lighting, and guardrails with live diff & JSON export | [happywanprompt.com/en](https://happywanprompt.com/en) ([中文版](https://happywanprompt.com/zh)) |
 | **42-Item Camera & Realism Keyword Bank** | Click-to-bundle tested focal lengths, directional lighting, fabric/skin physics & foley cues | [happywanprompt.com/en/modifiers](https://happywanprompt.com/en/modifiers) |
-| **Official-Style 45s Showcase & Pricing Calculator** | Hover-to-play 15s–45s previews + 480P / 720P / 1080P per-second budget estimator | [tryhappywan.app/en](https://tryhappywan.app/en) ([Pricing](https://tryhappywan.app/en/happywan-pricing)) |
-| **How to Use HappyWan Outside China** | Step-by-step guide to running Wan / HappyWan workflows globally without a Chinese phone number | [tryhappywan.app/en/how-to-use-happywan](https://tryhappywan.app/en/how-to-use-happywan) |
+| **24 Official-Style 45s Showcase & Pricing Calculator** | Hover-to-play 24 real 15s–45s HappyWan demos with native AI audio, instant search, 15s/30s/45s filters & 480P/720P/1080P budget estimator | [tryhappywan.app/en](https://tryhappywan.app/en) ([Pricing](https://tryhappywan.app/en/happywan-pricing)) |
+| **How to Use HappyWan Outside China** | Step-by-step guide to running Wan / HappyWan workflows globally without a Chinese phone number | [tryhappywan.app/en/use-cases/use-happywan-outside-china](https://tryhappywan.app/en/use-cases/use-happywan-outside-china) ([Quick Guide](https://tryhappywan.app/en/how-to-use-happywan)) |
 
 ---
 
@@ -53,7 +53,62 @@ Controlled 50mm close-up settling on natural breathing and subtle eye movement a
 [Continuity Guardrail]: Preserve @Image1 facial structure, costume weave, and lighting across every cut; natural skin texture with zero CGI plastic sheen.
 ```
 
-> Want to customize variables live or browse 12 full breakdowns (Commercials, Short Dramas, UGC, Anime & VFX)? Open the [12 Fine-Tunable HappyWan Recipes](https://happywanprompt.com/en/templates).
+> Want to customize variables live or browse 12 full breakdowns (Commercials, Short Dramas, UGC, Anime & VFX)? Open the [12 Fine-Tunable HappyWan Recipes](https://happywanprompt.com/en/templates) or watch all 24 real outputs with native AI audio on [TryHappyWan.app](https://tryhappywan.app/en).
+
+---
+
+## 24 Real HappyWan Showcase Demos & Prompt Breakdowns (With Native AI Audio)
+
+All 24 real official & public showcase videos (`15s / 30s / 45s`, hover-to-play + unmute for native AI dialogue/SFX/music, 1-click structured prompt copy & JSON export):
+
+### Cinematic Film (5)
+
+| Template | Duration | Ratio | Key Technique | Video & Full Prompt |
+|---|---|---|---|---|
+| **Bamboo Forest Sword Duel** | 45s | 21:9 | 35mm wuxia choreography, 1.0x real-time physics, 180° axis lock | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/bamboo-forest-wuxia-duel-45s) |
+| **Butterfly Back to the Page** | 45s | 16:9 | 70 multimodal refs, 9 worlds continuous one-take | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/butterfly-book-70-refs-45s) |
+| **The Search: Hollywood Concept Trailer** | 45s | 21:9 | 30-shot anamorphic ring narrative, English narration + BRAAAM hits | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/hollywood-soap-bubble-45s) |
+| **The Female Knight: Rembrandt-Lit IMAX Epic** | 30s | 21:9 | Pure Text-to-Video (zero refs), Panavision C-series optics | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/female-knight-epic-30s) |
+| **Rainbow Rain Garden One-Take** | 15s | 16:9 | Macro-to-wide glide, liquid-to-alabaster papercraft morph | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/rainbow-rain-garden-15s) |
+
+### Commercial Ad (5)
+
+| Template | Duration | Ratio | Key Technique | Video & Full Prompt |
+|---|---|---|---|---|
+| **HappyWan × RUN Neon Carbon Sneaker** | 30s | 16:9 | Product macro lock, crimson energy halo, desert buggy race | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/happywan-x-run-sneaker-30s) |
+| **Coastal Summer Resort Fashion Film** | 30s | 16:9 | 35mm editorial montage with 15s wardrobe-change identity lock | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/coastal-summer-fashion-30s) |
+| **Bauhaus Headphones: 9-Style Timestamp Edit** | 30s | 16:9 | Frame-accurate V2V style swaps synced to original beat | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/bauhaus-headphone-edit-30s) |
+| **Playing Card to Cyber-Neon Supercar** | 15s | 16:9 | Pre-vis motion-referenced showroom transformation | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/card-to-supercar-transform-15s) |
+| **Color-Shifting Leather Fringe Handbag** | 15s | 9:16 | Fixed one-take luxury tabletop ad with playful physics | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/color-shift-fringe-bag-15s) |
+
+### Anime & Stylized VFX (5)
+
+| Template | Duration | Ratio | Key Technique | Video & Full Prompt |
+|---|---|---|---|---|
+| **Arcane-Style Rain Bridge Brawler Duel** | 45s | 16:9 | Fortiche 3D+2D hand-painted gouache, kinetic strikes & impact frames | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/arcane-rain-brawl-45s) |
+| **Digital Life & Human Memory** | 45s | 16:9 | Feature-film PBR 3D robot animation across 12 locked assets | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/digital-life-anime-45s) |
+| **Silver Kitten's 5-Style Storybook Odyssey** | 45s | 16:9 | Stop-motion → watercolor → 16-bit pixel → ink → papercraft | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/silver-kitten-adventure-45s) |
+| **Midnight Geometry Show** | 30s | 16:9 | Pure 2D flat Bauhaus/Constructivist motion graphics, 18 relay cuts | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/midnight-geometry-mg-30s) |
+| **Cyborg Glitch-Afterimage Breakout** | 15s | 16:9 | 6-shot high-speed sci-fi combat with diegetic glitch trails | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/cyborg-afterimage-escape-15s) |
+
+### Short Drama & Dialogue (5)
+
+| Template | Duration | Ratio | Key Technique | Video & Full Prompt |
+|---|---|---|---|---|
+| **Another Possibility (1992 Crime Drama)** | 45s | 21:9 | Fincher-inspired precinct lighting, naturalistic English ensemble acting | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/san-francisco-crime-45s) |
+| **19th-Century Vienna Ballroom Waltz** | 45s | 16:9 | 4 locked characters, live string quartet, Viennese German dialogue | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/vienna-ballroom-waltz-45s) |
+| **What Is Happiness? (6-Language Global Portrait)** | 45s | 16:9 | ARRI Alexa 65 85mm close-ups across 7 countries & 6 languages | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/what-is-happiness-45s) |
+| **3D White-Box Pre-Vis to Photoreal Drama** | 30s | 16:9 | Clay 3D spatial blocking to photoreal 5-actor crime scene | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/godfather-whitebox-blocking-30s) |
+| **Golden-Hour Traditional Lion Dance** | 30s | 16:9 | Volumetric sunset shafts, realistic fur physics & gong audio | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/traditional-lion-dance-30s) |
+
+### E-commerce UGC & Viral Formats (4)
+
+| Template | Duration | Ratio | Key Technique | Video & Full Prompt |
+|---|---|---|---|---|
+| **K-Pop 4-Member Electro-Goth MV** | 45s | 16:9 | Word-for-word vocal lip-sync to `@Audio1` across two grand sets | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/kpop-electro-goth-mv-45s) |
+| **Peephole Home Tour: 8-Style Timestamp Edit** | 30s | 16:9 | Everyday apartment footage → halftone / neon 3D / gongbi painting | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/peephole-multi-style-edit-30s) |
+| **Surreal NYC Street Balloon-Horse Dance** | 30s | 16:9 | Deadpan sunlit NYC dark-comedy commercial choreography | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/balloon-horse-nyc-dance-30s) |
+| **Fisheye Doorbell Santa Cat Comedy** | 30s | 9:16 | Front-door fisheye cam → first-person POV with authentic purrs | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/christmas-cat-doorbell-ugc) |
 
 ---
 
