@@ -1,0 +1,1672 @@
+{
+  "schemaVersion": "1.0",
+  "model": "Alibaba HappyWan (Wan 4.0 / Black Falcon)",
+  "count": 25,
+  "tools": {
+    "showcase": "https://tryhappywan.app/en",
+    "promptGrader": "https://happywanprompt.com/en/grader",
+    "agensiSkill": "https://www.agensi.io/skills/happywan-prompt-director-45s-70-ref-ai-video-architect"
+  },
+  "prompts": [
+    {
+      "slug": "bamboo-forest-wuxia-duel-45s",
+      "title": "Bamboo Forest Sword Duel (45s Wuxia One-Take Action)",
+      "subtitle": "35mm cinematic wuxia sword choreography with 1.0x real-time combat physics, drum hits, and zero magic VFX.",
+      "category": "Cinematic Film",
+      "durationSec": 45,
+      "aspectRatio": "21:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "45s Action",
+        "Wuxia Duel",
+        "35mm Film",
+        "Real-Time Physics"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image1",
+          "label": "@Image1 (Male Swordsman)",
+          "kind": "image",
+          "description": "Swordsman in coarse light-gray linen robe, frayed black gauze vest, antique coin necklace, holding a rigid straight steel blade"
+        },
+        {
+          "tag": "@Image2",
+          "label": "@Image2 (Female Assassin)",
+          "kind": "image",
+          "description": "Swordswoman in wide woven bamboo hat, heavy gray linen scarf, layered earthy robes, holding a rigid forged straight sword"
+        },
+        {
+          "tag": "@Image3",
+          "label": "@Image3 (Bamboo Clearing)",
+          "kind": "image",
+          "description": "Sun-dappled emerald bamboo forest clearing with thatched wooden tea shelter on screen-left and dusty leaf-strewn ground"
+        }
+      ],
+      "shots": [
+        {
+          "id": "bf-1",
+          "startSec": 0,
+          "endSec": 15,
+          "camera": "Push In",
+          "visual": "75mm close-up on @Image2 holding her unsheathed straight steel blade horizontally across her fierce eyes beneath her bamboo hat in @Image3. Cut to 50mm arc around @Image1 standing eyes closed; the instant he snaps his eyes open, @Image2 explodes forward in two strides into a leaping downward thrust met by @Image1's crisp backhand parry and high-speed close-quarters clash.",
+          "audio": "Quiet bamboo wind and rustling leaves; first heavy Eastern war drum drops on eye-open, followed by crisp forged steel clangs and cloth snapping."
+        },
+        {
+          "id": "bf-2",
+          "startSec": 15,
+          "endSec": 30,
+          "camera": "Tracking",
+          "visual": "Continuous 25mm waist-level tracking through low spinning sweeps, a brief 5-meter vertical top-down flash revealing swirling footwork and dust, a mid-air shin-to-shin kick clash, and @Image2's signature leaping palm-spin blade release arching over @Image1's deep backbend before both land in swapped positions and freeze in sudden silence.",
+          "audio": "Relentless steel clashes, dull mid-air kick thud, accelerating war drums that cut cleanly to dead silence with falling bamboo leaves at 00:27."
+        },
+        {
+          "id": "bf-3",
+          "startSec": 30,
+          "endSec": 45,
+          "camera": "Crane Up",
+          "visual": "@Image1 lunges from screen-right to reignite high-density close-quarters sword exchanges, vaults into a backlit 18mm low-angle overhead slash to swap sides again, then catches @Image2's sword wrist with his bare left hand, ducks under her arm in a tight spin, and halts his horizontal blade centimeters from her throat.",
+          "audio": "Explosive second-round percussion and rapid blade strikes ending on one final heavy drum hit synchronized to the freeze-frame blade halt."
+        }
+      ],
+      "directorNotes": [
+        "Lock 1.0x real-time physical speed and rigid steel blades—explicitly forbid glowing sword aura, magic sparks, or slow-motion floating.",
+        "Maintain strict 180-degree screen axis; execute both left/right position swaps organically via continuous physical acrobatics.",
+        "Keep pure wind and leaf ambience during the opening and mid-duel freeze so war drums and steel clangs hit with maximum dynamic contrast."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 45s · 21:9 · 1080P · Cinematic Film]\n\n[Reference Manifest]\n- @Image1 (image): Swordsman in coarse light-gray linen robe, frayed black gauze vest, antique coin necklace, holding a rigid straight steel blade\n- @Image2 (image): Swordswoman in wide woven bamboo hat, heavy gray linen scarf, layered earthy robes, holding a rigid forged straight sword\n- @Image3 (image): Sun-dappled emerald bamboo forest clearing with thatched wooden tea shelter on screen-left and dusty leaf-strewn ground\n\n[00:00-00:15] Shot 1 (Push In):\n75mm close-up on @Image2 holding her unsheathed straight steel blade horizontally across her fierce eyes beneath her bamboo hat in @Image3. Cut to 50mm arc around @Image1 standing eyes closed; the instant he snaps his eyes open, @Image2 explodes forward in two strides into a leaping downward thrust met by @Image1's crisp backhand parry and high-speed close-quarters clash.\n[Native Audio]: Quiet bamboo wind and rustling leaves; first heavy Eastern war drum drops on eye-open, followed by crisp forged steel clangs and cloth snapping.\n\n[00:15-00:30] Shot 2 (Tracking):\nContinuous 25mm waist-level tracking through low spinning sweeps, a brief 5-meter vertical top-down flash revealing swirling footwork and dust, a mid-air shin-to-shin kick clash, and @Image2's signature leaping palm-spin blade release arching over @Image1's deep backbend before both land in swapped positions and freeze in sudden silence.\n[Native Audio]: Relentless steel clashes, dull mid-air kick thud, accelerating war drums that cut cleanly to dead silence with falling bamboo leaves at 00:27.\n\n[00:30-00:45] Shot 3 (Crane Up):\n@Image1 lunges from screen-right to reignite high-density close-quarters sword exchanges, vaults into a backlit 18mm low-angle overhead slash to swap sides again, then catches @Image2's sword wrist with his bare left hand, ducks under her arm in a tight spin, and halts his horizontal blade centimeters from her throat.\n[Native Audio]: Explosive second-round percussion and rapid blade strikes ending on one final heavy drum hit synchronized to the freeze-frame blade halt.\n\n[Director & Continuity Guardrails]\n- Lock 1.0x real-time physical speed and rigid steel blades—explicitly forbid glowing sword aura, magic sparks, or slow-motion floating.\n- Maintain strict 180-degree screen axis; execute both left/right position swaps organically via continuous physical acrobatics.\n- Keep pure wind and leaf ambience during the opening and mid-duel freeze so war drums and steel clangs hit with maximum dynamic contrast.",
+      "markdownPath": "prompts/bamboo-forest-wuxia-duel-45s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/bamboo-forest-wuxia-duel-45s"
+    },
+    {
+      "slug": "butterfly-book-70-refs-45s",
+      "title": "Butterfly Back to the Page (45s · 70-Reference One-Take)",
+      "subtitle": "Seamless 45-second continuous flight across 9 worlds driven by 70 multimodal reference anchors.",
+      "category": "Cinematic Film",
+      "durationSec": 45,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "70 References",
+        "45s One-Take",
+        "World Transitions",
+        "Official Demo"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image47",
+          "label": "@Image47 (Hero Butterfly)",
+          "kind": "image",
+          "description": "Consistent 7cm iridescent butterfly wing geometry, vein pattern, and markings maintained across all 45 seconds"
+        },
+        {
+          "tag": "@Image35",
+          "label": "@Image35–@Image43 (9 Scene Anchors)",
+          "kind": "image",
+          "description": "Chinese garden corridor, Rococo salon, domed library, Gatsby ballroom, kitchen, LA overpass, ancient fortress, and Greek trireme"
+        },
+        {
+          "tag": "@Video9",
+          "label": "@Video1–@Video10 (Flight Motion Guides)",
+          "kind": "video",
+          "description": "Close-range 8–12cm wide-angle flight trajectory and obstacle-avoidance choreography references"
+        }
+      ],
+      "shots": [
+        {
+          "id": "bb-1",
+          "startSec": 0,
+          "endSec": 15,
+          "camera": "Tracking",
+          "visual": "In a sunlit forest camp, @Image47 lifts off an open illustrated book with a brief gold edge shimmer and banks into @Image35 Chinese garden corridor, slips between timber pillars into a pastel Rococo macaron salon, follows a butler into a soaring domed walnut library, and dodges a book cart toward a lit banquet archway.",
+          "audio": "Warm forest breeze transitioning seamlessly into wooden corridor resonance, delicate porcelain clinks, rolling library cart wheels, and distant jazz brushes."
+        },
+        {
+          "id": "bb-2",
+          "startSec": 15,
+          "endSec": 30,
+          "camera": "Tracking",
+          "visual": "Glides past clinking champagne flutes in a Gatsby white-and-gold banquet hall, follows a waiter into a steaming steel restaurant kitchen weaving around oil bottles, exits into sunlit Los Angeles overpass dancers where a swirling yellow dress wipes cleanly into ochre banners over an ancient fortress courtyard, slipping through a narrow gate crack.",
+          "audio": "Crystal glass clink, sizzling kitchen woks, bright sunlit brass rhythm blending into deep ancient war drums and whistling gate wind."
+        },
+        {
+          "id": "bb-3",
+          "startSec": 30,
+          "endSec": 45,
+          "camera": "Crane Up",
+          "visual": "Emerges over rolling indigo ocean waves beside an ancient Greek trireme as a colossal Kraken tentacle looms behind the mast; dives into the tilting cargo hold past scrambling sailors, climbs out a sunlit high porthole directly back into the sunlit forest canopy, and lands on the final page to morph smoothly into the white HappyWan emblem.",
+          "audio": "Crashing ocean surf, creaking ship timbers, muffled hull impacts fading back into peaceful birdsong and soft page stillness."
+        }
+      ],
+      "directorNotes": [
+        "Keep the hero butterfly (@Image47) continuously visible 8–12cm ahead of the lens; never let doors, fabrics, or transitions cut to black.",
+        "Motivate every portal organically—guests, butlers, waiters, and swirling yellow dance skirts open spaces for their own actions rather than for the butterfly.",
+        "Stage obstacles in frame first (columns, book carts, champagne flutes, ship rigging) before the butterfly banks cleanly around them."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 45s · 16:9 · 1080P · Cinematic Film]\n\n[Reference Manifest]\n- @Image47 (image): Consistent 7cm iridescent butterfly wing geometry, vein pattern, and markings maintained across all 45 seconds\n- @Image35 (image): Chinese garden corridor, Rococo salon, domed library, Gatsby ballroom, kitchen, LA overpass, ancient fortress, and Greek trireme\n- @Video9 (video): Close-range 8–12cm wide-angle flight trajectory and obstacle-avoidance choreography references\n\n[00:00-00:15] Shot 1 (Tracking):\nIn a sunlit forest camp, @Image47 lifts off an open illustrated book with a brief gold edge shimmer and banks into @Image35 Chinese garden corridor, slips between timber pillars into a pastel Rococo macaron salon, follows a butler into a soaring domed walnut library, and dodges a book cart toward a lit banquet archway.\n[Native Audio]: Warm forest breeze transitioning seamlessly into wooden corridor resonance, delicate porcelain clinks, rolling library cart wheels, and distant jazz brushes.\n\n[00:15-00:30] Shot 2 (Tracking):\nGlides past clinking champagne flutes in a Gatsby white-and-gold banquet hall, follows a waiter into a steaming steel restaurant kitchen weaving around oil bottles, exits into sunlit Los Angeles overpass dancers where a swirling yellow dress wipes cleanly into ochre banners over an ancient fortress courtyard, slipping through a narrow gate crack.\n[Native Audio]: Crystal glass clink, sizzling kitchen woks, bright sunlit brass rhythm blending into deep ancient war drums and whistling gate wind.\n\n[00:30-00:45] Shot 3 (Crane Up):\nEmerges over rolling indigo ocean waves beside an ancient Greek trireme as a colossal Kraken tentacle looms behind the mast; dives into the tilting cargo hold past scrambling sailors, climbs out a sunlit high porthole directly back into the sunlit forest canopy, and lands on the final page to morph smoothly into the white HappyWan emblem.\n[Native Audio]: Crashing ocean surf, creaking ship timbers, muffled hull impacts fading back into peaceful birdsong and soft page stillness.\n\n[Director & Continuity Guardrails]\n- Keep the hero butterfly (@Image47) continuously visible 8–12cm ahead of the lens; never let doors, fabrics, or transitions cut to black.\n- Motivate every portal organically—guests, butlers, waiters, and swirling yellow dance skirts open spaces for their own actions rather than for the butterfly.\n- Stage obstacles in frame first (columns, book carts, champagne flutes, ship rigging) before the butterfly banks cleanly around them.",
+      "markdownPath": "prompts/butterfly-book-70-refs-45s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/butterfly-book-70-refs-45s"
+    },
+    {
+      "slug": "rainbow-rain-garden-15s",
+      "title": "Rainbow Rain Garden One-Take (15s Liquid-to-Papercraft)",
+      "subtitle": "Unbroken 15-second macro-to-wide glide where iridescent rain transforms blooming flowers into alabaster papercraft.",
+      "category": "Cinematic Film",
+      "durationSec": 15,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "15s One-Take",
+        "Fluid Macro",
+        "Style Morph",
+        "happywan.cn Pick"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image1",
+          "label": "@Image1 (Opening Garden State)",
+          "kind": "image",
+          "description": "Sunlit garden ground stream carrying iridescent rainbow water reflections"
+        },
+        {
+          "tag": "@Image2",
+          "label": "@Image2 (Mid-Shot Floral Transformation)",
+          "kind": "image",
+          "description": "Macro close-up of garden blossoms washed by seven-color liquid into creamy white papercraft petals"
+        },
+        {
+          "tag": "@Image3",
+          "label": "@Image3 (Final Wide Garden Tableau)",
+          "kind": "image",
+          "description": "Wide sunlit garden space preserving the same flowerpots, character silhouette, and left-to-right water flow"
+        }
+      ],
+      "shots": [
+        {
+          "id": "rr-1",
+          "startSec": 0,
+          "endSec": 5,
+          "camera": "Tracking",
+          "visual": "Extreme macro ground-level lateral skim following @Image1 sunlit iridescent rainbow water droplets rippling and racing from left to right across lush green garden moss and pebbles.",
+          "audio": "Crystalline raindrop patter, bright sparkling stream murmur, delicate airy marimba harmonics."
+        },
+        {
+          "id": "rr-2",
+          "startSec": 5,
+          "endSec": 10,
+          "camera": "Crane Up",
+          "visual": "Without cutting, the lens rises smoothly into a tight macro close-up of @Image2 garden blooms as shimmering seven-color water washes over the petals, gently bleaching real botanical texture into intricate milk-white layered papercraft.",
+          "audio": "Soft rushing water veil transitioning into crisp delicate paper rustle and warm swelling strings."
+        },
+        {
+          "id": "rr-3",
+          "startSec": 10,
+          "endSec": 15,
+          "camera": "Push In",
+          "visual": "Fluid backward pullback revealing @Image3 medium-wide garden composition with matching flowerpots, sunlit greenery, and the luminous rainbow stream coursing cleanly across the frame.",
+          "audio": "Serene shimmering acoustic decay fading into warm afternoon garden breeze."
+        }
+      ],
+      "directorNotes": [
+        "Keep left-to-right water momentum continuous across all three visual states (@Image1 → @Image2 → @Image3) without a single hidden cut.",
+        "Maintain identical sunlit garden layout and flowerpots so the poetic papercraft material shift feels physically grounded."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 15s · 16:9 · 1080P · Cinematic Film]\n\n[Reference Manifest]\n- @Image1 (image): Sunlit garden ground stream carrying iridescent rainbow water reflections\n- @Image2 (image): Macro close-up of garden blossoms washed by seven-color liquid into creamy white papercraft petals\n- @Image3 (image): Wide sunlit garden space preserving the same flowerpots, character silhouette, and left-to-right water flow\n\n[00:00-00:05] Shot 1 (Tracking):\nExtreme macro ground-level lateral skim following @Image1 sunlit iridescent rainbow water droplets rippling and racing from left to right across lush green garden moss and pebbles.\n[Native Audio]: Crystalline raindrop patter, bright sparkling stream murmur, delicate airy marimba harmonics.\n\n[00:05-00:10] Shot 2 (Crane Up):\nWithout cutting, the lens rises smoothly into a tight macro close-up of @Image2 garden blooms as shimmering seven-color water washes over the petals, gently bleaching real botanical texture into intricate milk-white layered papercraft.\n[Native Audio]: Soft rushing water veil transitioning into crisp delicate paper rustle and warm swelling strings.\n\n[00:10-00:15] Shot 3 (Push In):\nFluid backward pullback revealing @Image3 medium-wide garden composition with matching flowerpots, sunlit greenery, and the luminous rainbow stream coursing cleanly across the frame.\n[Native Audio]: Serene shimmering acoustic decay fading into warm afternoon garden breeze.\n\n[Director & Continuity Guardrails]\n- Keep left-to-right water momentum continuous across all three visual states (@Image1 → @Image2 → @Image3) without a single hidden cut.\n- Maintain identical sunlit garden layout and flowerpots so the poetic papercraft material shift feels physically grounded.",
+      "markdownPath": "prompts/rainbow-rain-garden-15s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/rainbow-rain-garden-15s"
+    },
+    {
+      "slug": "happywan-x-run-sneaker-30s",
+      "title": "HappyWan × RUN Neon Carbon Sneaker Commercial (30s)",
+      "subtitle": "High-voltage studio packshot, crimson energy halo, desert buggy race, and carbon sole macro lock.",
+      "category": "Commercial Ad",
+      "durationSec": 30,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "E-Commerce Ad",
+        "Sneaker Macro",
+        "Neon Studio",
+        "Product Lock"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image1",
+          "label": "@Image1 (Hero Carbon Sneaker)",
+          "kind": "image",
+          "description": "Matte black-and-crimson sculpted carbon-plated running sneaker with beveled heel sole and red eyelets"
+        },
+        {
+          "tag": "@Image2",
+          "label": "@Image2 (Red Shoebox & Neon Sign)",
+          "kind": "image",
+          "description": "Crimson athletic shoebox on industrial metal workbench beneath glowing 'HappyWan X RUN' neon sign"
+        },
+        {
+          "tag": "@Audio1",
+          "label": "@Audio1 (High-Octane Electronic Beat)",
+          "kind": "audio",
+          "description": "Driving sub-bass synth pulse with metallic whooshes and engine roar risers"
+        }
+      ],
+      "shots": [
+        {
+          "id": "xr-1",
+          "startSec": 0,
+          "endSec": 10,
+          "camera": "Push In",
+          "visual": "Moody dark industrial workshop lit by warm skylight shafts and a glowing 'HappyWan X RUN' neon sign. Camera pushes smoothly toward @Image1 resting between open crimson shoeboxes (@Image2) beside an electric guitar, catching razor-sharp red rim light along the sculpted midsole.",
+          "audio": "@Audio1 low analog synth thrum building under crisp neon hum and electric guitar harmonic."
+        },
+        {
+          "id": "xr-2",
+          "startSec": 10,
+          "endSec": 20,
+          "camera": "Orbit",
+          "visual": "Dynamic cut into pitch-black studio space as @Image1 levitates vertically inside a vertical plume of glowing crimson thermal mist and smoke trails, rotating smoothly before smashing into a sunlit desert dust storm chasing a crimson HappyWan off-road race buggy kicking up golden sand.",
+          "audio": "Explosive bass drop on levitation, whooshing energy crackle, revving off-road V8 engine and gravel spray."
+        },
+        {
+          "id": "xr-3",
+          "startSec": 20,
+          "endSec": 30,
+          "camera": "Push In",
+          "visual": "Ultra-crisp commercial macro close-up of @Image1 carbon heel and aggressive crimson outsole resting on dark reflective obsidian with glowing red under-lighting, locking exact mesh weave and sole contours cleanly.",
+          "audio": "Punchy final percussion hit resolving into clean high-tech sub-bass tail."
+        }
+      ],
+      "directorNotes": [
+        "Lock @Image1 matte mesh upper, sculpted red heel counter, and split midsole cavity across both studio macro and high-contrast crimson halo shots.",
+        "Use deep obsidian negative space around the crimson energy aura so product silhouette reads effortlessly at mobile feed scale."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 30s · 16:9 · 1080P · Commercial Ad]\n\n[Reference Manifest]\n- @Image1 (image): Matte black-and-crimson sculpted carbon-plated running sneaker with beveled heel sole and red eyelets\n- @Image2 (image): Crimson athletic shoebox on industrial metal workbench beneath glowing 'HappyWan X RUN' neon sign\n- @Audio1 (audio): Driving sub-bass synth pulse with metallic whooshes and engine roar risers\n\n[00:00-00:10] Shot 1 (Push In):\nMoody dark industrial workshop lit by warm skylight shafts and a glowing 'HappyWan X RUN' neon sign. Camera pushes smoothly toward @Image1 resting between open crimson shoeboxes (@Image2) beside an electric guitar, catching razor-sharp red rim light along the sculpted midsole.\n[Native Audio]: @Audio1 low analog synth thrum building under crisp neon hum and electric guitar harmonic.\n\n[00:10-00:20] Shot 2 (Orbit):\nDynamic cut into pitch-black studio space as @Image1 levitates vertically inside a vertical plume of glowing crimson thermal mist and smoke trails, rotating smoothly before smashing into a sunlit desert dust storm chasing a crimson HappyWan off-road race buggy kicking up golden sand.\n[Native Audio]: Explosive bass drop on levitation, whooshing energy crackle, revving off-road V8 engine and gravel spray.\n\n[00:20-00:30] Shot 3 (Push In):\nUltra-crisp commercial macro close-up of @Image1 carbon heel and aggressive crimson outsole resting on dark reflective obsidian with glowing red under-lighting, locking exact mesh weave and sole contours cleanly.\n[Native Audio]: Punchy final percussion hit resolving into clean high-tech sub-bass tail.\n\n[Director & Continuity Guardrails]\n- Lock @Image1 matte mesh upper, sculpted red heel counter, and split midsole cavity across both studio macro and high-contrast crimson halo shots.\n- Use deep obsidian negative space around the crimson energy aura so product silhouette reads effortlessly at mobile feed scale.",
+      "markdownPath": "prompts/happywan-x-run-sneaker-30s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/happywan-x-run-sneaker-30s"
+    },
+    {
+      "slug": "coastal-summer-fashion-30s",
+      "title": "Coastal Summer Resort Fashion Film (30s Vintage Montage)",
+      "subtitle": "35mm editorial summer lookbook along white limestone sea cliffs with 15s wardrobe-change continuity.",
+      "category": "Commercial Ad",
+      "durationSec": 30,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "Fashion Ad",
+        "35mm Film",
+        "Wardrobe Lock",
+        "Coastal Editorial"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image1",
+          "label": "@Image1 (Model A — Two Outfits)",
+          "kind": "image",
+          "description": "Look 1: ivory strapless fringe gown + silver bangles; Look 2: cream headscarf, ivory vest, butter-yellow skirt & gold arm cuff"
+        },
+        {
+          "tag": "@Image2",
+          "label": "@Image2 (Model B — Two Outfits)",
+          "kind": "image",
+          "description": "Look 1: pale lemon halter cutout dress + strappy heels; Look 2: ivory satin slip dress, cream neck scarf & gold bangle"
+        },
+        {
+          "tag": "@Image3",
+          "label": "@Image3 (Limestone Coast Master)",
+          "kind": "image",
+          "description": "Weathered off-white stratified coastal rock shelves, clear blue-gray tide pools, and sunlit sea cliffs"
+        }
+      ],
+      "shots": [
+        {
+          "id": "cs-1",
+          "startSec": 0,
+          "endSec": 10,
+          "camera": "Handheld",
+          "visual": "35mm film grain montage along @Image3 pale stratified limestone shore. Low-angle tracking captures @Image1's swaying ivory fringe dress and white lace-up sandals striding beside @Image2's pale lemon halter dress in crisp sea breeze, intercut with tide-pool reflections and sunlit smiles.",
+          "audio": "Rhythmic Atlantic waves breaking gently below cliffs, soft sea breeze, warm nostalgic indie-acoustic guitar strums."
+        },
+        {
+          "id": "cs-2",
+          "startSec": 10,
+          "endSec": 20,
+          "camera": "Tracking",
+          "visual": "Energetic whip-pan and elliptical cut at 00:15 transitions smoothly into Look 2: @Image1 in ivory tailored vest and cream headscarf alongside @Image2 in ivory satin slip dress and flowing scarf resting across sunlit dry coastal grass as golden late-afternoon backlight warms skin textures.",
+          "audio": "Subtle film-reel splice click, shimmering warm synth pad swelling over gentle coastal wind."
+        },
+        {
+          "id": "cs-3",
+          "startSec": 20,
+          "endSec": 30,
+          "camera": "Aerial Drone",
+          "visual": "Sweeping golden-hour close-up portraits bathed in honeyed rim light cut to a serene wide coastal ridge silhouette as both models walk toward the glowing horizon above calm tide pools.",
+          "audio": "Warm sunset acoustic chord resolution fading into distant ocean surf."
+        }
+      ],
+      "directorNotes": [
+        "Anchor both faces strictly to Look 1 stills while switching outfits cleanly at the 00:15 elliptical cut—never morph clothing mid-shot.",
+        "Contrast macro footsteps, quick black-and-white eye inserts, and sunlit coastal rock wide shots for authentic luxury resort pacing."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 30s · 16:9 · 1080P · Commercial Ad]\n\n[Reference Manifest]\n- @Image1 (image): Look 1: ivory strapless fringe gown + silver bangles; Look 2: cream headscarf, ivory vest, butter-yellow skirt & gold arm cuff\n- @Image2 (image): Look 1: pale lemon halter cutout dress + strappy heels; Look 2: ivory satin slip dress, cream neck scarf & gold bangle\n- @Image3 (image): Weathered off-white stratified coastal rock shelves, clear blue-gray tide pools, and sunlit sea cliffs\n\n[00:00-00:10] Shot 1 (Handheld):\n35mm film grain montage along @Image3 pale stratified limestone shore. Low-angle tracking captures @Image1's swaying ivory fringe dress and white lace-up sandals striding beside @Image2's pale lemon halter dress in crisp sea breeze, intercut with tide-pool reflections and sunlit smiles.\n[Native Audio]: Rhythmic Atlantic waves breaking gently below cliffs, soft sea breeze, warm nostalgic indie-acoustic guitar strums.\n\n[00:10-00:20] Shot 2 (Tracking):\nEnergetic whip-pan and elliptical cut at 00:15 transitions smoothly into Look 2: @Image1 in ivory tailored vest and cream headscarf alongside @Image2 in ivory satin slip dress and flowing scarf resting across sunlit dry coastal grass as golden late-afternoon backlight warms skin textures.\n[Native Audio]: Subtle film-reel splice click, shimmering warm synth pad swelling over gentle coastal wind.\n\n[00:20-00:30] Shot 3 (Aerial Drone):\nSweeping golden-hour close-up portraits bathed in honeyed rim light cut to a serene wide coastal ridge silhouette as both models walk toward the glowing horizon above calm tide pools.\n[Native Audio]: Warm sunset acoustic chord resolution fading into distant ocean surf.\n\n[Director & Continuity Guardrails]\n- Anchor both faces strictly to Look 1 stills while switching outfits cleanly at the 00:15 elliptical cut—never morph clothing mid-shot.\n- Contrast macro footsteps, quick black-and-white eye inserts, and sunlit coastal rock wide shots for authentic luxury resort pacing.",
+      "markdownPath": "prompts/coastal-summer-fashion-30s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/coastal-summer-fashion-30s"
+    },
+    {
+      "slug": "bauhaus-headphone-edit-30s",
+      "title": "Timestamped Multi-Style Video Edit: Bauhaus Headphones (30s)",
+      "subtitle": "Precision timestamped style swapping across 9 art styles while locking original motion, camera roll, and beat.",
+      "category": "Commercial Ad",
+      "durationSec": 30,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "Timestamp Edit",
+        "9 Style Swaps",
+        "Video-to-Video",
+        "Headphone Ad"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Video1",
+          "label": "@Video1 (Master Live-Action Source)",
+          "kind": "video",
+          "description": "30-second fisheye Bauhaus room performance with silver over-ear headphones, camera rolls, and beat-matched cuts"
+        },
+        {
+          "tag": "@Image1",
+          "label": "@Image1–@Image9 (9 Style References)",
+          "kind": "image",
+          "description": "Impasto oil, B&W ink hatch sketch, 3D neon comic with arcs, retro halftone print, pop collage, X-ray schematic, and VHS glitch"
+        }
+      ],
+      "shots": [
+        {
+          "id": "bh-1",
+          "startSec": 0,
+          "endSec": 10,
+          "camera": "Handheld",
+          "visual": "Locked to @Video1 fisheye Bauhaus living room: opens live-action, flips on a finger snap into thick expressionist oil impasto, snaps into crisp black-and-white ink hatching sketch (@Image2) with photoreal chrome headphones floating forward, and bursts at 00:06 into 3D neon comic CG crackling with magenta-blue electric arcs.",
+          "audio": "Original @Video1 groovy electronic beat with sharp finger-snap cue and electric static accent on the 00:06 drop."
+        },
+        {
+          "id": "bh-2",
+          "startSec": 10,
+          "endSec": 20,
+          "camera": "Orbit",
+          "visual": "At 00:10 full-frame switches to grainy retro printed comic halftone (@Image9), rebounds to 3D neon comic at 00:13, drops cleanly back to razor-sharp photorealistic live-action at 00:16 for the hero silver headphone close-up, then explodes into torn-paper pop-art collage at 00:17.",
+          "audio": "Beat-locked bass groove with tactile paper-tear transition and crisp studio clarity on the 00:16 product hero."
+        },
+        {
+          "id": "bh-3",
+          "startSec": 20,
+          "endSec": 30,
+          "camera": "Push In",
+          "visual": "At 00:23 the silver headphones reveal a transparent X-ray acoustic driver cutaway while spinning in rhythm; as the performer places the headphones back on, horizontal analog glitch bands sweep across the Bauhaus room through the final frame.",
+          "audio": "Punchy rhythmic outro synced to final headphone clamp and analog glitch sweep."
+        }
+      ],
+      "directorNotes": [
+        "Anchor @Video1 strictly as the motion, timing, fisheye distortion, and audio master—never add extra shots or drift off the beat.",
+        "Specify exact timestamp boundaries (00:06, 00:10, 00:13, 00:16, 00:17, 00:23) so style changes snap cleanly on finger snaps and bass hits."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 30s · 16:9 · 1080P · Commercial Ad]\n\n[Reference Manifest]\n- @Video1 (video): 30-second fisheye Bauhaus room performance with silver over-ear headphones, camera rolls, and beat-matched cuts\n- @Image1 (image): Impasto oil, B&W ink hatch sketch, 3D neon comic with arcs, retro halftone print, pop collage, X-ray schematic, and VHS glitch\n\n[00:00-00:10] Shot 1 (Handheld):\nLocked to @Video1 fisheye Bauhaus living room: opens live-action, flips on a finger snap into thick expressionist oil impasto, snaps into crisp black-and-white ink hatching sketch (@Image2) with photoreal chrome headphones floating forward, and bursts at 00:06 into 3D neon comic CG crackling with magenta-blue electric arcs.\n[Native Audio]: Original @Video1 groovy electronic beat with sharp finger-snap cue and electric static accent on the 00:06 drop.\n\n[00:10-00:20] Shot 2 (Orbit):\nAt 00:10 full-frame switches to grainy retro printed comic halftone (@Image9), rebounds to 3D neon comic at 00:13, drops cleanly back to razor-sharp photorealistic live-action at 00:16 for the hero silver headphone close-up, then explodes into torn-paper pop-art collage at 00:17.\n[Native Audio]: Beat-locked bass groove with tactile paper-tear transition and crisp studio clarity on the 00:16 product hero.\n\n[00:20-00:30] Shot 3 (Push In):\nAt 00:23 the silver headphones reveal a transparent X-ray acoustic driver cutaway while spinning in rhythm; as the performer places the headphones back on, horizontal analog glitch bands sweep across the Bauhaus room through the final frame.\n[Native Audio]: Punchy rhythmic outro synced to final headphone clamp and analog glitch sweep.\n\n[Director & Continuity Guardrails]\n- Anchor @Video1 strictly as the motion, timing, fisheye distortion, and audio master—never add extra shots or drift off the beat.\n- Specify exact timestamp boundaries (00:06, 00:10, 00:13, 00:16, 00:17, 00:23) so style changes snap cleanly on finger snaps and bass hits.",
+      "markdownPath": "prompts/bauhaus-headphone-edit-30s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/bauhaus-headphone-edit-30s"
+    },
+    {
+      "slug": "digital-life-anime-45s",
+      "title": "Digital Life & Human Memory (45s Cinematic 3D Animation)",
+      "subtitle": "Feature-film PBR 3D animation following a weathered little robot through ruined cities and glowing family memories.",
+      "category": "Anime",
+      "durationSec": 45,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "45s 3D Animation",
+        "PBR Cinema",
+        "12 Asset Locks",
+        "Sci-Fi Emotion"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image1",
+          "label": "@Image1–@Image2 (Little Robot)",
+          "kind": "image",
+          "description": "Weathered copper-plated compact robot with warm glowing eyes in both ruined-city and sunlit memory park states"
+        },
+        {
+          "tag": "@Image7",
+          "label": "@Image7–@Image10 (Mechanical Flora)",
+          "kind": "image",
+          "description": "Mechanical butterfly, glowing dragonfly, and luminous cobalt-blue crystalline mechanical tree"
+        },
+        {
+          "tag": "@Image12",
+          "label": "@Image12 (Memory Family)",
+          "kind": "image",
+          "description": "Father, mother, and young daughter strolling down a blooming park walkway in warm afternoon sunlight"
+        }
+      ],
+      "shots": [
+        {
+          "id": "dl-1",
+          "startSec": 0,
+          "endSec": 15,
+          "camera": "Push In",
+          "visual": "Sun-bleached weathered metropolis ruins under drifting amber dust. @Image1 little copper robot pauses amid broken concrete, tilting its round visor with softly blinking glowing eyes as a tiny delicate mechanical butterfly (@Image7) flutters into its outstretched metallic palm.",
+          "audio": "Soft desert wind across concrete ruins, delicate servo whir, gentle crystalline chime as the mechanical butterfly alights."
+        },
+        {
+          "id": "dl-2",
+          "startSec": 15,
+          "endSec": 30,
+          "camera": "Tracking",
+          "visual": "Warm golden bloom transitions into the sunlit memory park: @Image1 trots happily along a flower-lined stone path beside @Image12 father, mother, and little daughter laughing under vibrant blossoms as a mechanical dragonfly skims across sunlit leaves.",
+          "audio": "Tender solo piano motif swelling into lush strings, distant joyful family laughter, soft summer park breeze."
+        },
+        {
+          "id": "dl-3",
+          "startSec": 30,
+          "endSec": 45,
+          "camera": "Crane Up",
+          "visual": "Back in the quiet twilight city, @Image1 looks upward as a towering luminous cobalt-blue mechanical tree (@Image9) unfurls glowing petals and releases streams of floating light across the horizon, camera craning majestically into the starry sky.",
+          "audio": "Hopeful orchestral swell with shimmering ethereal harmonics settling into warm resonant silence."
+        }
+      ],
+      "directorNotes": [
+        "Pair stylized expressive character proportions with physically based weathered metal, dust, and volumetric sunlight for feature-animation warmth.",
+        "Contrast dusty ochre ruins in Act 1 against lush emerald-and-gold memory park lighting in Act 2 for instant emotional storytelling without dialogue."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 45s · 16:9 · 1080P · Anime]\n\n[Reference Manifest]\n- @Image1 (image): Weathered copper-plated compact robot with warm glowing eyes in both ruined-city and sunlit memory park states\n- @Image7 (image): Mechanical butterfly, glowing dragonfly, and luminous cobalt-blue crystalline mechanical tree\n- @Image12 (image): Father, mother, and young daughter strolling down a blooming park walkway in warm afternoon sunlight\n\n[00:00-00:15] Shot 1 (Push In):\nSun-bleached weathered metropolis ruins under drifting amber dust. @Image1 little copper robot pauses amid broken concrete, tilting its round visor with softly blinking glowing eyes as a tiny delicate mechanical butterfly (@Image7) flutters into its outstretched metallic palm.\n[Native Audio]: Soft desert wind across concrete ruins, delicate servo whir, gentle crystalline chime as the mechanical butterfly alights.\n\n[00:15-00:30] Shot 2 (Tracking):\nWarm golden bloom transitions into the sunlit memory park: @Image1 trots happily along a flower-lined stone path beside @Image12 father, mother, and little daughter laughing under vibrant blossoms as a mechanical dragonfly skims across sunlit leaves.\n[Native Audio]: Tender solo piano motif swelling into lush strings, distant joyful family laughter, soft summer park breeze.\n\n[00:30-00:45] Shot 3 (Crane Up):\nBack in the quiet twilight city, @Image1 looks upward as a towering luminous cobalt-blue mechanical tree (@Image9) unfurls glowing petals and releases streams of floating light across the horizon, camera craning majestically into the starry sky.\n[Native Audio]: Hopeful orchestral swell with shimmering ethereal harmonics settling into warm resonant silence.\n\n[Director & Continuity Guardrails]\n- Pair stylized expressive character proportions with physically based weathered metal, dust, and volumetric sunlight for feature-animation warmth.\n- Contrast dusty ochre ruins in Act 1 against lush emerald-and-gold memory park lighting in Act 2 for instant emotional storytelling without dialogue.",
+      "markdownPath": "prompts/digital-life-anime-45s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/digital-life-anime-45s"
+    },
+    {
+      "slug": "midnight-geometry-mg-30s",
+      "title": "Midnight Geometry Show (30s Bauhaus 2D Motion Graphics)",
+      "subtitle": "Pure 2D flat Bauhaus & Constructivist circus animation linking 18 graphic relay transitions in vermilion and gold.",
+      "category": "Anime",
+      "durationSec": 30,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "2D MG Animation",
+        "Bauhaus Poster",
+        "18 Graphic Cuts",
+        "Flat Design"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image1",
+          "label": "@Image1 (Ringmaster & Performers)",
+          "kind": "image",
+          "description": "Geometric mid-century ringmaster, brass horn musicians, acrobats, and dancers in matte black, vermilion, cream, and gold"
+        },
+        {
+          "tag": "@Image3",
+          "label": "@Image3–@Image9 (Stage Geometry)",
+          "kind": "image",
+          "description": "Constructivist red circus drapes, piano-key stairs, brass tuba scale-contrast frames, and top-down ballet circles"
+        }
+      ],
+      "shots": [
+        {
+          "id": "mg-1",
+          "startSec": 0,
+          "endSec": 10,
+          "camera": "Static",
+          "visual": "Pure flat 2D Bauhaus stage against pitch black with vermilion curtains. @Image1 geometric ringmaster raises a baton as miniature striped brass musicians march across ruled staff lines, golden musical notes leaping out of an oversized tuba horn into rhythmic graphic arcs.",
+          "audio": "Jaunty vintage brass fanfare, crisp snare drum rolls, and playful staccato clarinet runs."
+        },
+        {
+          "id": "mg-2",
+          "startSec": 10,
+          "endSec": 20,
+          "camera": "Push In",
+          "visual": "Seamless shape-relay transitions swing from giant brass curves into top-down spinning geometric ballet dancers, leaping circus trapeze silhouettes, and bold Constructivist diagonal typography ladders pulsing in lockstep with percussive accents.",
+          "audio": "Energetic upbeat swing-jazz percussion, xylophone arpeggios, and snappy cymbal accents."
+        },
+        {
+          "id": "mg-3",
+          "startSec": 20,
+          "endSec": 30,
+          "camera": "Crane Up",
+          "visual": "All performers converge across interlocking vermilion stripes and champagne-gold circles, pulling back cleanly into a symmetrical mid-century modernist curtain call framing the ringmaster's final bow.",
+          "audio": "Triumphant big-band brass finale landing on a crisp snare-and-cymbal button."
+        }
+      ],
+      "directorNotes": [
+        "Strictly enforce pure 2D flat graphic planes (black, vermilion, warm cream, champagne gold) so zero 3D shading or photoreal textures leak in.",
+        "Chain scenes through graphic match-cuts (horn bells, spinning skirts, geometric stairs) rather than disconnected static slides."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 30s · 16:9 · 1080P · Anime]\n\n[Reference Manifest]\n- @Image1 (image): Geometric mid-century ringmaster, brass horn musicians, acrobats, and dancers in matte black, vermilion, cream, and gold\n- @Image3 (image): Constructivist red circus drapes, piano-key stairs, brass tuba scale-contrast frames, and top-down ballet circles\n\n[00:00-00:10] Shot 1 (Static):\nPure flat 2D Bauhaus stage against pitch black with vermilion curtains. @Image1 geometric ringmaster raises a baton as miniature striped brass musicians march across ruled staff lines, golden musical notes leaping out of an oversized tuba horn into rhythmic graphic arcs.\n[Native Audio]: Jaunty vintage brass fanfare, crisp snare drum rolls, and playful staccato clarinet runs.\n\n[00:10-00:20] Shot 2 (Push In):\nSeamless shape-relay transitions swing from giant brass curves into top-down spinning geometric ballet dancers, leaping circus trapeze silhouettes, and bold Constructivist diagonal typography ladders pulsing in lockstep with percussive accents.\n[Native Audio]: Energetic upbeat swing-jazz percussion, xylophone arpeggios, and snappy cymbal accents.\n\n[00:20-00:30] Shot 3 (Crane Up):\nAll performers converge across interlocking vermilion stripes and champagne-gold circles, pulling back cleanly into a symmetrical mid-century modernist curtain call framing the ringmaster's final bow.\n[Native Audio]: Triumphant big-band brass finale landing on a crisp snare-and-cymbal button.\n\n[Director & Continuity Guardrails]\n- Strictly enforce pure 2D flat graphic planes (black, vermilion, warm cream, champagne gold) so zero 3D shading or photoreal textures leak in.\n- Chain scenes through graphic match-cuts (horn bells, spinning skirts, geometric stairs) rather than disconnected static slides.",
+      "markdownPath": "prompts/midnight-geometry-mg-30s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/midnight-geometry-mg-30s"
+    },
+    {
+      "slug": "san-francisco-crime-45s",
+      "title": "Another Possibility (45s 1992 Crime Investigation Drama)",
+      "subtitle": "David Fincher-inspired 1990s precinct drama with muted yellow-green lighting and naturalistic English ensemble acting.",
+      "category": "Short Drama",
+      "durationSec": 45,
+      "aspectRatio": "21:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "English",
+      "tags": [
+        "45s Crime Drama",
+        "1990s Cinema",
+        "Ensemble Dialogue",
+        "21:9 Scope"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image1",
+          "label": "@Image1 (Lead Detectives)",
+          "kind": "image",
+          "description": "Early-1990s San Francisco homicide detectives in rumpled dress shirts, loosened ties, and dark wool suit"
+        },
+        {
+          "tag": "@Image2",
+          "label": "@Image2 (1992 Precinct Squad Room)",
+          "kind": "image",
+          "description": "Oppressive fluorescent-lit police bullpen with Venetian blinds, CRT monitors, paper case files, and banker lamps"
+        }
+      ],
+      "shots": [
+        {
+          "id": "sf-1",
+          "startSec": 0,
+          "endSec": 15,
+          "camera": "Tracking",
+          "visual": "San Francisco, 1992, 2:00 a.m. Photorealistic 21:9 scope camera follows a senior detective (@Image1) in a dark suit stepping past glass partitions into @Image2 dim fluorescent-lit homicide squad room filled with CRT monitors, corkboards, and exhausted detectives hunched over case folders.",
+          "audio": "Low fluorescent ballast hum, distant ringing precinct phone, soft leather shoes on linoleum, restrained English dialogue opening the case review."
+        },
+        {
+          "id": "sf-2",
+          "startSec": 15,
+          "endSec": 30,
+          "camera": "Push In",
+          "visual": "Measured over-the-shoulder and medium ensemble framing around the cluttered oak conference table lit by green-shaded lamps. Detectives pass black-and-white crime-scene photographs and challenge a six-week-old timeline assumption with subtle tense glances.",
+          "audio": "Crisp manila folder slap, natural overlapping English debate with accurate lip-sync, quiet muffled city rain outside Venetian blinds."
+        },
+        {
+          "id": "sf-3",
+          "startSec": 30,
+          "endSec": 45,
+          "camera": "Static",
+          "visual": "Slow tight close-up on the lead female investigator studying a overlooked detail on a case photograph under cool sodium-green spill as the room falls dead quiet on a chilling realization.",
+          "audio": "Subtle tense low cello drone creeping under breathing room tone and a measured closing English line."
+        }
+      ],
+      "directorNotes": [
+        "Hold muted fluorescent yellow-green and amber banker-lamp lighting throughout all 45 seconds—avoid modern LED teal-orange grading.",
+        "Keep performances restrained and conversational with realistic overlapping room tone, paper rustles, and unhurried camera drift."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 45s · 21:9 · 1080P · Short Drama]\n\n[Reference Manifest]\n- @Image1 (image): Early-1990s San Francisco homicide detectives in rumpled dress shirts, loosened ties, and dark wool suit\n- @Image2 (image): Oppressive fluorescent-lit police bullpen with Venetian blinds, CRT monitors, paper case files, and banker lamps\n\n[00:00-00:15] Shot 1 (Tracking):\nSan Francisco, 1992, 2:00 a.m. Photorealistic 21:9 scope camera follows a senior detective (@Image1) in a dark suit stepping past glass partitions into @Image2 dim fluorescent-lit homicide squad room filled with CRT monitors, corkboards, and exhausted detectives hunched over case folders.\n[Native Audio]: Low fluorescent ballast hum, distant ringing precinct phone, soft leather shoes on linoleum, restrained English dialogue opening the case review.\n\n[00:15-00:30] Shot 2 (Push In):\nMeasured over-the-shoulder and medium ensemble framing around the cluttered oak conference table lit by green-shaded lamps. Detectives pass black-and-white crime-scene photographs and challenge a six-week-old timeline assumption with subtle tense glances.\n[Native Audio]: Crisp manila folder slap, natural overlapping English debate with accurate lip-sync, quiet muffled city rain outside Venetian blinds.\n\n[00:30-00:45] Shot 3 (Static):\nSlow tight close-up on the lead female investigator studying a overlooked detail on a case photograph under cool sodium-green spill as the room falls dead quiet on a chilling realization.\n[Native Audio]: Subtle tense low cello drone creeping under breathing room tone and a measured closing English line.\n\n[Director & Continuity Guardrails]\n- Hold muted fluorescent yellow-green and amber banker-lamp lighting throughout all 45 seconds—avoid modern LED teal-orange grading.\n- Keep performances restrained and conversational with realistic overlapping room tone, paper rustles, and unhurried camera drift.",
+      "markdownPath": "prompts/san-francisco-crime-45s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/san-francisco-crime-45s"
+    },
+    {
+      "slug": "vienna-ballroom-waltz-45s",
+      "title": "19th-Century Vienna Ballroom Waltz (45s German Period Drama)",
+      "subtitle": "Candlelit imperial ballroom with 4 locked period characters, live string quartet, and Viennese German dialogue.",
+      "category": "Short Drama",
+      "durationSec": 45,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "German",
+      "tags": [
+        "Period Drama",
+        "German Lip-Sync",
+        "4-Cast Lock",
+        "Live Strings"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image1",
+          "label": "@Image1 (Miss Seidel)",
+          "kind": "image",
+          "description": "Lead heroine in misty-blue silk ballgown, chestnut low chignon, pearl drop earrings, and ivory folding fan"
+        },
+        {
+          "tag": "@Image2",
+          "label": "@Image2 (Felix)",
+          "kind": "image",
+          "description": "Aristocratic gentleman in tailored black tailcoat with white camellia boutonniere"
+        },
+        {
+          "tag": "@Image3",
+          "label": "@Image3–@Image5 (Noble Ladies & Quartet)",
+          "kind": "image",
+          "description": "Two gossiping noblewomen with burgundy fan and lorgnette opera glasses, plus a four-piece chamber string quartet"
+        }
+      ],
+      "shots": [
+        {
+          "id": "vb-1",
+          "startSec": 0,
+          "endSec": 15,
+          "camera": "Orbit",
+          "visual": "Double-height 19th-century Vienna palace ballroom glowing with crystal chandeliers and tall candelabra. @Image2 in black tailcoat leads @Image1 in misty-blue silk gown across the polished parquet floor in a graceful sweeping waltz surrounded by swirling period couples.",
+          "audio": "Live chamber string quartet playing a luminous 144-BPM Viennese waltz, rustling silk hems, soft polite ballroom murmur."
+        },
+        {
+          "id": "vb-2",
+          "startSec": 15,
+          "endSec": 30,
+          "camera": "Push In",
+          "visual": "Cutaway to @Image3 two noblewomen seated along gilded velvet chairs—one lifting her lorgnette opera glasses, the other whispering wry commentary behind a burgundy folding fan—before gliding back to @Image1 and @Image2 exchanging hushed Viennese German lines mid-turn.",
+          "audio": "Authentic Austrian-accented German dialogue with natural lip-sync woven cleanly over warm live violin and cello phrasing."
+        },
+        {
+          "id": "vb-3",
+          "startSec": 30,
+          "endSec": 45,
+          "camera": "Tracking",
+          "visual": "The string quartet (@Image5) shifts briskly into a lively 120-BPM polka; camera tracks smoothly alongside @Image1's poised smile and flickering candlelight reflections across silk and pearl earrings as the dance accelerates.",
+          "audio": "Crisp bow transitions into spirited 120-BPM polka rhythm, light laughter, and rhythmic heeled steps on oak parquet."
+        }
+      ],
+      "directorNotes": [
+        "Preserve authentic silk folds, matte wool tailcoats, and natural skin sheen under warm chandelier candlelight without plastic AI smoothing.",
+        "Bind each seated noblewoman and quartet player with separate reference sheets so cutaways hold seating order and props."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 45s · 16:9 · 1080P · Short Drama]\n\n[Reference Manifest]\n- @Image1 (image): Lead heroine in misty-blue silk ballgown, chestnut low chignon, pearl drop earrings, and ivory folding fan\n- @Image2 (image): Aristocratic gentleman in tailored black tailcoat with white camellia boutonniere\n- @Image3 (image): Two gossiping noblewomen with burgundy fan and lorgnette opera glasses, plus a four-piece chamber string quartet\n\n[00:00-00:15] Shot 1 (Orbit):\nDouble-height 19th-century Vienna palace ballroom glowing with crystal chandeliers and tall candelabra. @Image2 in black tailcoat leads @Image1 in misty-blue silk gown across the polished parquet floor in a graceful sweeping waltz surrounded by swirling period couples.\n[Native Audio]: Live chamber string quartet playing a luminous 144-BPM Viennese waltz, rustling silk hems, soft polite ballroom murmur.\n\n[00:15-00:30] Shot 2 (Push In):\nCutaway to @Image3 two noblewomen seated along gilded velvet chairs—one lifting her lorgnette opera glasses, the other whispering wry commentary behind a burgundy folding fan—before gliding back to @Image1 and @Image2 exchanging hushed Viennese German lines mid-turn.\n[Native Audio]: Authentic Austrian-accented German dialogue with natural lip-sync woven cleanly over warm live violin and cello phrasing.\n\n[00:30-00:45] Shot 3 (Tracking):\nThe string quartet (@Image5) shifts briskly into a lively 120-BPM polka; camera tracks smoothly alongside @Image1's poised smile and flickering candlelight reflections across silk and pearl earrings as the dance accelerates.\n[Native Audio]: Crisp bow transitions into spirited 120-BPM polka rhythm, light laughter, and rhythmic heeled steps on oak parquet.\n\n[Director & Continuity Guardrails]\n- Preserve authentic silk folds, matte wool tailcoats, and natural skin sheen under warm chandelier candlelight without plastic AI smoothing.\n- Bind each seated noblewoman and quartet player with separate reference sheets so cutaways hold seating order and props.",
+      "markdownPath": "prompts/vienna-ballroom-waltz-45s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/vienna-ballroom-waltz-45s"
+    },
+    {
+      "slug": "christmas-cat-doorbell-ugc",
+      "title": "Fisheye Doorbell Santa Cat Comedy (26s Viral Pet UGC)",
+      "subtitle": "Absurd heartwarming comedy shifting from front-door fisheye cam to first-person welcome with authentic fur & purrs.",
+      "category": "E-commerce UGC",
+      "durationSec": 30,
+      "aspectRatio": "9:16",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "Viral Pet UGC",
+        "Fisheye Cam",
+        "Comedy Hook",
+        "happywan.cn Pick"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image1",
+          "label": "@Image1 (Santa Orange Tabby)",
+          "kind": "image",
+          "description": "Chubby fluffy orange tabby cat wearing a red knit Santa hat, crimson holiday cape with brass bell, carrying a tied gift pouch"
+        }
+      ],
+      "shots": [
+        {
+          "id": "cc-1",
+          "startSec": 0,
+          "endSec": 10,
+          "camera": "Static",
+          "visual": "Photorealistic smart-doorbell fisheye camera perspective looking down onto a warmly lit apartment hallway doormat. @Image1 chubby orange tabby cat wearing a red Santa hat and tiny cape with a brass bell sits beside a ribboned gift pouch, staring earnestly into the lens and waving one fluffy paw right at the camera.",
+          "audio": "Crisp electronic doorbell chime, tiny brass bell jingle, soft inquisitive cat meow and gentle scratching."
+        },
+        {
+          "id": "cc-2",
+          "startSec": 10,
+          "endSec": 20,
+          "camera": "Handheld",
+          "visual": "@Image1 leans forward and presses its fluffy paw directly over the fisheye glass, wiping the frame momentarily dark—cutting seamlessly into a handheld first-person human POV pulling the wooden front door open to reveal the proud Santa cat trotting inside with the gift pouch.",
+          "audio": "Soft thump on camera glass, metallic door deadbolt turning, creaking hinges, warm affectionate human chuckle."
+        },
+        {
+          "id": "cc-3",
+          "startSec": 20,
+          "endSec": 30,
+          "camera": "Handheld",
+          "visual": "Warm golden apartment interior lit by twinkling Christmas tree bokeh. @Image1 drops the gift pouch neatly by the slippers and rubs happily against the owner's ankles, tail curling upward with crisp natural fur physics.",
+          "audio": "Deep cozy cat purring, soft bell tinkle, gentle warm acoustic holiday chime."
+        }
+      ],
+      "directorNotes": [
+        "Use realistic hallway porch lighting and slight wide-angle fisheye barrel distortion in Act 1 to trigger instant scroll-stop curiosity in TikTok/Shorts feeds.",
+        "Use the cat's fluffy paw covering the lens at 00:12 as a completely organic physical match-cut into the first-person door opening."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 30s · 9:16 · 1080P · E-commerce UGC]\n\n[Reference Manifest]\n- @Image1 (image): Chubby fluffy orange tabby cat wearing a red knit Santa hat, crimson holiday cape with brass bell, carrying a tied gift pouch\n\n[00:00-00:10] Shot 1 (Static):\nPhotorealistic smart-doorbell fisheye camera perspective looking down onto a warmly lit apartment hallway doormat. @Image1 chubby orange tabby cat wearing a red Santa hat and tiny cape with a brass bell sits beside a ribboned gift pouch, staring earnestly into the lens and waving one fluffy paw right at the camera.\n[Native Audio]: Crisp electronic doorbell chime, tiny brass bell jingle, soft inquisitive cat meow and gentle scratching.\n\n[00:10-00:20] Shot 2 (Handheld):\n@Image1 leans forward and presses its fluffy paw directly over the fisheye glass, wiping the frame momentarily dark—cutting seamlessly into a handheld first-person human POV pulling the wooden front door open to reveal the proud Santa cat trotting inside with the gift pouch.\n[Native Audio]: Soft thump on camera glass, metallic door deadbolt turning, creaking hinges, warm affectionate human chuckle.\n\n[00:20-00:30] Shot 3 (Handheld):\nWarm golden apartment interior lit by twinkling Christmas tree bokeh. @Image1 drops the gift pouch neatly by the slippers and rubs happily against the owner's ankles, tail curling upward with crisp natural fur physics.\n[Native Audio]: Deep cozy cat purring, soft bell tinkle, gentle warm acoustic holiday chime.\n\n[Director & Continuity Guardrails]\n- Use realistic hallway porch lighting and slight wide-angle fisheye barrel distortion in Act 1 to trigger instant scroll-stop curiosity in TikTok/Shorts feeds.\n- Use the cat's fluffy paw covering the lens at 00:12 as a completely organic physical match-cut into the first-person door opening.",
+      "markdownPath": "prompts/christmas-cat-doorbell-ugc.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/christmas-cat-doorbell-ugc"
+    },
+    {
+      "slug": "kpop-electro-goth-mv-45s",
+      "title": "K-Pop 4-Member Electro-Goth MV (45s Vocal Lip-Sync)",
+      "subtitle": "High-fashion K-pop choreography synced word-for-word to @Audio1 vocals across a crimson courtyard and organ cathedral.",
+      "category": "E-commerce UGC",
+      "durationSec": 45,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "English",
+      "tags": [
+        "45s K-Pop MV",
+        "Vocal Lip-Sync",
+        "4-Member Lock",
+        "Electro-Goth"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image1",
+          "label": "@Image1–@Image4 (4 K-Pop Members)",
+          "kind": "image",
+          "description": "Four styled Korean girl-group idols in avant-garde ivory-and-black gothic couture with consistent faces and hair"
+        },
+        {
+          "tag": "@Image5",
+          "label": "@Image5 (Cathedral & Crimson Water Court)",
+          "kind": "image",
+          "description": "Monumental pipe-organ electric chapel with floating chrome mechanical heart and crimson-ribbon shallow water courtyard"
+        },
+        {
+          "tag": "@Audio1",
+          "label": "@Audio1 (Original Master Vocal Track)",
+          "kind": "audio",
+          "description": "45-second pre-chorus to chorus electro-goth pop vocal stem locked 1:1 with lip-sync and choreography drops"
+        }
+      ],
+      "shots": [
+        {
+          "id": "kp-1",
+          "startSec": 0,
+          "endSec": 15,
+          "camera": "Push In",
+          "visual": "Intimate cinematic close-up on the silver-haired lead vocalist (@Image1) locking eyes with the lens as she sings the pre-chorus line 'Kneel to the chassis' with razor-sharp lip-sync, pulling back to reveal her white deconstructed gothic gown inside @Image5 towering pipe-organ cathedral beneath a floating chrome mechanical heart.",
+          "audio": "@Audio1 atmospheric electro-goth pre-chorus vocals over pulsing dark synth bass and distant cathedral reverb."
+        },
+        {
+          "id": "kp-2",
+          "startSec": 15,
+          "endSec": 30,
+          "camera": "Tracking",
+          "visual": "On the chorus drop, all four members (@Image1–@Image4) execute synchronized sharp group choreography across the monumental stone nave as the floating mechanical heart pulses open in rhythm, intercut with billowing crimson silk ribbons rising above a shallow reflective water courtyard.",
+          "audio": "@Audio1 full-power electronic chorus drop with crisp layered harmonies and pounding industrial snare."
+        },
+        {
+          "id": "kp-3",
+          "startSec": 30,
+          "endSec": 45,
+          "camera": "Crane Up",
+          "visual": "Dynamic rapid-cut vocal relays between all four members framed in dramatic volumetric window shafts, culminating in a grand crane-up tableau as the quartet holds a fierce closing formation beneath the glowing mechanical heart on the final 'spark' tail.",
+          "audio": "@Audio1 soaring final chorus vocal sustaining cleanly to the echoing 'spark' synth fadeout."
+        }
+      ],
+      "directorNotes": [
+        "Lock @Audio1 strictly as the sole unedited vocal master so breaths, phrasing, and chorus drops align to every lip movement and dance footfall.",
+        "Alternate tight expressive facial vocal close-ups with sweeping wide architectural cathedral shots to keep idols' faces and couture outfits central."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 45s · 16:9 · 1080P · E-commerce UGC]\n\n[Reference Manifest]\n- @Image1 (image): Four styled Korean girl-group idols in avant-garde ivory-and-black gothic couture with consistent faces and hair\n- @Image5 (image): Monumental pipe-organ electric chapel with floating chrome mechanical heart and crimson-ribbon shallow water courtyard\n- @Audio1 (audio): 45-second pre-chorus to chorus electro-goth pop vocal stem locked 1:1 with lip-sync and choreography drops\n\n[00:00-00:15] Shot 1 (Push In):\nIntimate cinematic close-up on the silver-haired lead vocalist (@Image1) locking eyes with the lens as she sings the pre-chorus line 'Kneel to the chassis' with razor-sharp lip-sync, pulling back to reveal her white deconstructed gothic gown inside @Image5 towering pipe-organ cathedral beneath a floating chrome mechanical heart.\n[Native Audio]: @Audio1 atmospheric electro-goth pre-chorus vocals over pulsing dark synth bass and distant cathedral reverb.\n\n[00:15-00:30] Shot 2 (Tracking):\nOn the chorus drop, all four members (@Image1–@Image4) execute synchronized sharp group choreography across the monumental stone nave as the floating mechanical heart pulses open in rhythm, intercut with billowing crimson silk ribbons rising above a shallow reflective water courtyard.\n[Native Audio]: @Audio1 full-power electronic chorus drop with crisp layered harmonies and pounding industrial snare.\n\n[00:30-00:45] Shot 3 (Crane Up):\nDynamic rapid-cut vocal relays between all four members framed in dramatic volumetric window shafts, culminating in a grand crane-up tableau as the quartet holds a fierce closing formation beneath the glowing mechanical heart on the final 'spark' tail.\n[Native Audio]: @Audio1 soaring final chorus vocal sustaining cleanly to the echoing 'spark' synth fadeout.\n\n[Director & Continuity Guardrails]\n- Lock @Audio1 strictly as the sole unedited vocal master so breaths, phrasing, and chorus drops align to every lip movement and dance footfall.\n- Alternate tight expressive facial vocal close-ups with sweeping wide architectural cathedral shots to keep idols' faces and couture outfits central.",
+      "markdownPath": "prompts/kpop-electro-goth-mv-45s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/kpop-electro-goth-mv-45s"
+    },
+    {
+      "slug": "hollywood-soap-bubble-45s",
+      "title": "The Search: Hollywood Concept Trailer (45s Ring Narrative)",
+      "subtitle": "30-shot anamorphic Hollywood trailer with deep English narration, BRAAAM hits, and circular soap-bubble payoff.",
+      "category": "Cinematic Film",
+      "durationSec": 45,
+      "aspectRatio": "21:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "English",
+      "tags": [
+        "45s Trailer",
+        "30 Shots",
+        "Anamorphic 21:9",
+        "Official Demo"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image1",
+          "label": "@Image1–@Image8 (8 World Locations)",
+          "kind": "image",
+          "description": "Golden dusk meadow, nocturnal city skyline, sunken shipwreck, blizzard ice wall, ruins, rainy intersection, office, dawn corner"
+        },
+        {
+          "tag": "@Image9",
+          "label": "@Image9 (Boy & Adult Protagonist)",
+          "kind": "image",
+          "description": "7-year-old boy chasing bubbles at dusk and his grown-up self in wrinkled white shirt and charcoal suit"
+        }
+      ],
+      "shots": [
+        {
+          "id": "hs-1",
+          "startSec": 0,
+          "endSec": 15,
+          "camera": "Handheld",
+          "visual": "Golden-hour anamorphic shot in @Image1 meadow as a 7-year-old boy (@Image9) leaps for floating soap bubbles—hard cut to black, then rising over a dusk city skyline, late-night office worker, silhouetted politician, deep-sea diver exploring a sunken hull, ice climber striking a blizzard wall, and archaeologist brushing an ancient stone chest.",
+          "audio": "Child's laugh abruptly cut into a deep brass BRAAAM, steady ticking clock pulse, and deep Hollywood narrator: 'Everyone is looking for something. Some look for it in money... in power. At the bottom of the sea...'"
+        },
+        {
+          "id": "hs-2",
+          "startSec": 15,
+          "endSec": 32,
+          "camera": "Handheld",
+          "visual": "Rapid-fire 0.5-second eye close-ups cut on every clock tick accelerate into frantic rain-drenched crosswalk crowds, brawling excavation teams, the exhausted adult man (@Image9) flipping his vibrating phone face down, and a blinding fluorescent mirror burn-to-white climax.",
+          "audio": "Drums accelerating under narrator: 'But no one can name it. We chase it. We fight for it. We give up our friends... ourselves.' Rising Shepard tone snaps into absolute silence on white-out."
+        },
+        {
+          "id": "hs-3",
+          "startSec": 32,
+          "endSec": 45,
+          "camera": "Push In",
+          "visual": "White-out resolves into a quiet empty morning street corner (@Image8). The grown man in a dark suit stops as a soap bubble drifts from a child on the steps; he gently touches it with one fingertip—it pops into fine mist as warm sunrise light returns to his smiling face.",
+          "audio": "Soft morning birdsong, gentle bubble pop paired with a single resonant piano note, narrator: 'Maybe it was never lost.' Echo of the opening child's laugh fades to black."
+        }
+      ],
+      "directorNotes": [
+        "Reserve warm golden backlight strictly for the opening meadow (00:00) and closing smile (00:40) so the middle montage feels cold and relentless.",
+        "Use exact sound design beats—opening laugh hard-cut to black BRAAAM, ticking clock eye-cuts, Shepard tone to white-out silence, and single piano note."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 45s · 21:9 · 1080P · Cinematic Film]\n\n[Reference Manifest]\n- @Image1 (image): Golden dusk meadow, nocturnal city skyline, sunken shipwreck, blizzard ice wall, ruins, rainy intersection, office, dawn corner\n- @Image9 (image): 7-year-old boy chasing bubbles at dusk and his grown-up self in wrinkled white shirt and charcoal suit\n\n[00:00-00:15] Shot 1 (Handheld):\nGolden-hour anamorphic shot in @Image1 meadow as a 7-year-old boy (@Image9) leaps for floating soap bubbles—hard cut to black, then rising over a dusk city skyline, late-night office worker, silhouetted politician, deep-sea diver exploring a sunken hull, ice climber striking a blizzard wall, and archaeologist brushing an ancient stone chest.\n[Native Audio]: Child's laugh abruptly cut into a deep brass BRAAAM, steady ticking clock pulse, and deep Hollywood narrator: 'Everyone is looking for something. Some look for it in money... in power. At the bottom of the sea...'\n\n[00:15-00:32] Shot 2 (Handheld):\nRapid-fire 0.5-second eye close-ups cut on every clock tick accelerate into frantic rain-drenched crosswalk crowds, brawling excavation teams, the exhausted adult man (@Image9) flipping his vibrating phone face down, and a blinding fluorescent mirror burn-to-white climax.\n[Native Audio]: Drums accelerating under narrator: 'But no one can name it. We chase it. We fight for it. We give up our friends... ourselves.' Rising Shepard tone snaps into absolute silence on white-out.\n\n[00:32-00:45] Shot 3 (Push In):\nWhite-out resolves into a quiet empty morning street corner (@Image8). The grown man in a dark suit stops as a soap bubble drifts from a child on the steps; he gently touches it with one fingertip—it pops into fine mist as warm sunrise light returns to his smiling face.\n[Native Audio]: Soft morning birdsong, gentle bubble pop paired with a single resonant piano note, narrator: 'Maybe it was never lost.' Echo of the opening child's laugh fades to black.\n\n[Director & Continuity Guardrails]\n- Reserve warm golden backlight strictly for the opening meadow (00:00) and closing smile (00:40) so the middle montage feels cold and relentless.\n- Use exact sound design beats—opening laugh hard-cut to black BRAAAM, ticking clock eye-cuts, Shepard tone to white-out silence, and single piano note.",
+      "markdownPath": "prompts/hollywood-soap-bubble-45s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/hollywood-soap-bubble-45s"
+    },
+    {
+      "slug": "godfather-whitebox-blocking-30s",
+      "title": "3D White-Box Pre-Vis to Photoreal Drama (30s One-Take)",
+      "subtitle": "Exact camera path and 5-actor spatial blocking driven by a 3D clay pre-vis video with live English dialogue.",
+      "category": "Short Drama",
+      "durationSec": 30,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "English",
+      "tags": [
+        "3D White-Box Control",
+        "One-Take Drama",
+        "5-Actor Lock",
+        "English Dialogue"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Video1",
+          "label": "@Video1 (3D White-Box Blocking)",
+          "kind": "video",
+          "description": "30-second low-poly 3D pre-visualization dictating exact camera path, character walk trajectories, occlusion, and framing"
+        },
+        {
+          "tag": "@Image1",
+          "label": "@Image1 (Dark Wood Study Set)",
+          "kind": "image",
+          "description": "Low-key warm study with dark wood wainscoting, Venetian blinds, black leather armchair, and practical desk lamp"
+        },
+        {
+          "tag": "@Image2",
+          "label": "@Image2–@Image6 (5 Character Sheets)",
+          "kind": "image",
+          "description": "Multi-angle look sheets for Michael (corduroy jacket), consigliere lawyer, Sonny, Member A, and Member B"
+        }
+      ],
+      "shots": [
+        {
+          "id": "gf-1",
+          "startSec": 0,
+          "endSec": 10,
+          "camera": "Tracking",
+          "visual": "Single unbroken 30-second shot following @Video1 camera blocking inside @Image1 low-key wood-paneled study. The lawyer rises and walks past seated Michael (@Image2) in the black leather armchair as Member A crosses past him on screen-left, forming a classic layered cinematic occlusion frame.",
+          "audio": "Soft footsteps on hardwood, quiet room tone, Michael delivers calm firm English line with exact lip-sync: 'We can't wait. We can't wait.'"
+        },
+        {
+          "id": "gf-2",
+          "startSec": 10,
+          "endSec": 20,
+          "camera": "Static",
+          "visual": "Holding the exact @Video1 spatial composition without cutting, Michael remains legs-crossed with hands on leather armrests delivering his pivotal warning while Member A stands partially framed on screen-left and the lawyer moves back toward the desk.",
+          "audio": "Compact natural American English delivery by Michael: 'Don't care what Sollozzo says about a deal. He's gonna kill Pop. Got to get Sollozzo.' Gravelly off-frame voice from screen-left: 'Mike is right.'"
+        },
+        {
+          "id": "gf-3",
+          "startSec": 20,
+          "endSec": 30,
+          "camera": "Static",
+          "visual": "Sonny steps into the right edge of frame (visible below the chest per @Video1 blocking) confronting Michael before turning counter-clockwise out of frame as Michael holds a quiet composed gaze to the 30-second mark.",
+          "audio": "Tense questioning English from right edge: 'What about this McCluskey? What do we do with this cop?' Footsteps retreat into quiet room ambience."
+        }
+      ],
+      "directorNotes": [
+        "Give @Video1 absolute authority over camera movement, walking trajectories, and foreground occlusions—never cut away to close-ups just for off-screen speakers.",
+        "Explicitly instruct the model to discard clay/mannequin textures from @Video1 and rebuild full photorealistic skin, corduroy, wool, and warm tungsten lighting."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 30s · 16:9 · 1080P · Short Drama]\n\n[Reference Manifest]\n- @Video1 (video): 30-second low-poly 3D pre-visualization dictating exact camera path, character walk trajectories, occlusion, and framing\n- @Image1 (image): Low-key warm study with dark wood wainscoting, Venetian blinds, black leather armchair, and practical desk lamp\n- @Image2 (image): Multi-angle look sheets for Michael (corduroy jacket), consigliere lawyer, Sonny, Member A, and Member B\n\n[00:00-00:10] Shot 1 (Tracking):\nSingle unbroken 30-second shot following @Video1 camera blocking inside @Image1 low-key wood-paneled study. The lawyer rises and walks past seated Michael (@Image2) in the black leather armchair as Member A crosses past him on screen-left, forming a classic layered cinematic occlusion frame.\n[Native Audio]: Soft footsteps on hardwood, quiet room tone, Michael delivers calm firm English line with exact lip-sync: 'We can't wait. We can't wait.'\n\n[00:10-00:20] Shot 2 (Static):\nHolding the exact @Video1 spatial composition without cutting, Michael remains legs-crossed with hands on leather armrests delivering his pivotal warning while Member A stands partially framed on screen-left and the lawyer moves back toward the desk.\n[Native Audio]: Compact natural American English delivery by Michael: 'Don't care what Sollozzo says about a deal. He's gonna kill Pop. Got to get Sollozzo.' Gravelly off-frame voice from screen-left: 'Mike is right.'\n\n[00:20-00:30] Shot 3 (Static):\nSonny steps into the right edge of frame (visible below the chest per @Video1 blocking) confronting Michael before turning counter-clockwise out of frame as Michael holds a quiet composed gaze to the 30-second mark.\n[Native Audio]: Tense questioning English from right edge: 'What about this McCluskey? What do we do with this cop?' Footsteps retreat into quiet room ambience.\n\n[Director & Continuity Guardrails]\n- Give @Video1 absolute authority over camera movement, walking trajectories, and foreground occlusions—never cut away to close-ups just for off-screen speakers.\n- Explicitly instruct the model to discard clay/mannequin textures from @Video1 and rebuild full photorealistic skin, corduroy, wool, and warm tungsten lighting.",
+      "markdownPath": "prompts/godfather-whitebox-blocking-30s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/godfather-whitebox-blocking-30s"
+    },
+    {
+      "slug": "what-is-happiness-45s",
+      "title": "What Is Happiness? (45s 6-Language Global Portrait Film)",
+      "subtitle": "Intimate ARRI Alexa 65 85mm close-ups across 7 countries speaking Mandarin, Italian, French, Japanese, Portuguese, and English.",
+      "category": "Short Drama",
+      "durationSec": 45,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "Multilingual (6 Languages)",
+      "tags": [
+        "6 Languages",
+        "85mm Portrait",
+        "Lip-Sync",
+        "Global Documentary"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image1",
+          "label": "@Image1–@Image7 (7 Global Portraits)",
+          "kind": "image",
+          "description": "Chinese doctor, Italian chef, French cinephile, Japanese musician, Brazilian footballer, British blind man, and young woman with hot noodles"
+        },
+        {
+          "tag": "@Audio1",
+          "label": "@Audio1 (Warm Piano & Strings)",
+          "kind": "audio",
+          "description": "Restrained acoustic piano and string score ducking cleanly beneath each speaker's native-language line"
+        }
+      ],
+      "shots": [
+        {
+          "id": "wh-1",
+          "startSec": 0,
+          "endSec": 15,
+          "camera": "Push In",
+          "visual": "ARRI Alexa 65 85mm f/1.8 portraits: opens on a 45-year-old Chinese doctor in a sunlit hospital corridor looking up from his chart; cuts to a 50-year-old Italian chef lit by orange pan flames; then a 25-year-old French woman in a dark cinema bathed in blue screen flicker.",
+          "audio": "Natural native-language lines with exact lip-sync over gentle @Audio1 piano: Mandarin ('病人能出院，就是快乐。'), Italian ('Fare un piatto perfetto.'), French ('Un bon film, c'est le bonheur.')."
+        },
+        {
+          "id": "wh-2",
+          "startSec": 15,
+          "endSec": 30,
+          "camera": "Handheld",
+          "visual": "A 28-year-old Japanese musician removing one headphone in a warm amber studio; a 22-year-old Brazilian footballer wiping dusk sweat on the pitch; and a 40-year-old blind British man gently touching sunlit white peony petals before turning with serene unfocused eyes.",
+          "audio": "Japanese ('音楽で誰かを笑顔にすること。'), Portuguese ('Jogar com meus amigos.'), and calm English ('Feeling the sun on my face.')."
+        },
+        {
+          "id": "wh-3",
+          "startSec": 30,
+          "endSec": 45,
+          "camera": "Static",
+          "visual": "Intimate fixed 85mm shot of a young Chinese woman smiling over a steaming bowl of hot noodles under a warm home lamp, followed by rhythmic 0.8-second montage cuts of all seven genuine smiles fading warmly to black.",
+          "audio": "Warm Mandarin ('下班回家，有碗热面。') leading into a tender piano-and-strings swell fading gently into silence."
+        }
+      ],
+      "directorNotes": [
+        "Use authentic natural skin texture (visible pores, subtle sweat, practical window or stove light) and explicitly forbid plastic beauty smoothing.",
+        "Keep each speaker's native line to 2–3 seconds with relaxed conversational cadence for maximum documentary sincerity."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 45s · 16:9 · 1080P · Short Drama]\n\n[Reference Manifest]\n- @Image1 (image): Chinese doctor, Italian chef, French cinephile, Japanese musician, Brazilian footballer, British blind man, and young woman with hot noodles\n- @Audio1 (audio): Restrained acoustic piano and string score ducking cleanly beneath each speaker's native-language line\n\n[00:00-00:15] Shot 1 (Push In):\nARRI Alexa 65 85mm f/1.8 portraits: opens on a 45-year-old Chinese doctor in a sunlit hospital corridor looking up from his chart; cuts to a 50-year-old Italian chef lit by orange pan flames; then a 25-year-old French woman in a dark cinema bathed in blue screen flicker.\n[Native Audio]: Natural native-language lines with exact lip-sync over gentle @Audio1 piano: Mandarin ('病人能出院，就是快乐。'), Italian ('Fare un piatto perfetto.'), French ('Un bon film, c'est le bonheur.').\n\n[00:15-00:30] Shot 2 (Handheld):\nA 28-year-old Japanese musician removing one headphone in a warm amber studio; a 22-year-old Brazilian footballer wiping dusk sweat on the pitch; and a 40-year-old blind British man gently touching sunlit white peony petals before turning with serene unfocused eyes.\n[Native Audio]: Japanese ('音楽で誰かを笑顔にすること。'), Portuguese ('Jogar com meus amigos.'), and calm English ('Feeling the sun on my face.').\n\n[00:30-00:45] Shot 3 (Static):\nIntimate fixed 85mm shot of a young Chinese woman smiling over a steaming bowl of hot noodles under a warm home lamp, followed by rhythmic 0.8-second montage cuts of all seven genuine smiles fading warmly to black.\n[Native Audio]: Warm Mandarin ('下班回家，有碗热面。') leading into a tender piano-and-strings swell fading gently into silence.\n\n[Director & Continuity Guardrails]\n- Use authentic natural skin texture (visible pores, subtle sweat, practical window or stove light) and explicitly forbid plastic beauty smoothing.\n- Keep each speaker's native line to 2–3 seconds with relaxed conversational cadence for maximum documentary sincerity.",
+      "markdownPath": "prompts/what-is-happiness-45s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/what-is-happiness-45s"
+    },
+    {
+      "slug": "peephole-multi-style-edit-30s",
+      "title": "Peephole Home Tour: 8-Style Timestamp Video Edit (30s)",
+      "subtitle": "Turns everyday apartment footage into B&W halftone, 3D neon comic, fairytale 3D, and classical gongbi painting on exact cues.",
+      "category": "E-commerce UGC",
+      "durationSec": 30,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "Timestamp Edit",
+        "8 Style Morphs",
+        "Gongbi Ink",
+        "UGC Magic"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Video1",
+          "label": "@Video1 (30s Everyday Home Footage)",
+          "kind": "video",
+          "description": "Continuous 30-second casual apartment walkthrough from door peephole through kitchen, music room, bedroom, bathroom, and dining table"
+        },
+        {
+          "tag": "@Image1",
+          "label": "@Image1–@Image9 (8 Style Anchors)",
+          "kind": "image",
+          "description": "B&W halftone crayon collage, warm comic, cobalt 3D neon comic, Disney 3D fairytale vines, and 2D gongbi silk painting lady"
+        }
+      ],
+      "shots": [
+        {
+          "id": "pm-1",
+          "startSec": 0,
+          "endSec": 10,
+          "camera": "Handheld",
+          "visual": "Locked to @Video1: glides through a yellow door peephole in live-action, hard-cuts at 00:00.8 into B&W ink halftone with colorful crayon stickers, wipes back to live kitchen via a passing green leaf at 00:04, and snaps into warm dual-character comic shading with brick-textured bread.",
+          "audio": "Playful upbeat rhythmic groove with crisp pop foley synced to each foreground transition."
+        },
+        {
+          "id": "pm-2",
+          "startSec": 10,
+          "endSec": 20,
+          "camera": "Tracking",
+          "visual": "Inside a cobalt music room, the young man collapses onto the rug and snaps on impact into a full hard-shaded 3D neon comic CG character sweeping dynamically with a vacuum cleaner while bright yellow motion lines trail behind; cuts to a mossy bedroom turning into a 3D fairytale character surrounded by growing vines and fluttering birds.",
+          "audio": "Energetic funk bassline, vacuum whoosh, and sparkling fairytale chimes as vines unfurl."
+        },
+        {
+          "id": "pm-3",
+          "startSec": 20,
+          "endSec": 30,
+          "camera": "Push In",
+          "visual": "At a bathroom mirror cheek-tap, both subject and mirror reflection transform simultaneously into a delicate 2D classical Chinese gongbi ink-painted lady—who then seamlessly cooks with a wooden spatula in a modern kitchen and lifts a celadon rice-cooker lid at 00:22 to reveal a playful smiley brick egg.",
+          "audio": "Crisp non-vocal 'pop' sound on mirror tap, gentle kitchen sizzle, and cheerful musical button."
+        }
+      ],
+      "directorNotes": [
+        "Trigger every style change on an organic physical beat—leaf wipe at 00:04, back hitting carpet, cheek tap in bathroom mirror, and rice-cooker lid lift at 00:22.",
+        "Keep reflection geometry physically accurate in the bathroom mirror shot so both real subject and reflection morph to 2D gongbi style on the exact same frame."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 30s · 16:9 · 1080P · E-commerce UGC]\n\n[Reference Manifest]\n- @Video1 (video): Continuous 30-second casual apartment walkthrough from door peephole through kitchen, music room, bedroom, bathroom, and dining table\n- @Image1 (image): B&W halftone crayon collage, warm comic, cobalt 3D neon comic, Disney 3D fairytale vines, and 2D gongbi silk painting lady\n\n[00:00-00:10] Shot 1 (Handheld):\nLocked to @Video1: glides through a yellow door peephole in live-action, hard-cuts at 00:00.8 into B&W ink halftone with colorful crayon stickers, wipes back to live kitchen via a passing green leaf at 00:04, and snaps into warm dual-character comic shading with brick-textured bread.\n[Native Audio]: Playful upbeat rhythmic groove with crisp pop foley synced to each foreground transition.\n\n[00:10-00:20] Shot 2 (Tracking):\nInside a cobalt music room, the young man collapses onto the rug and snaps on impact into a full hard-shaded 3D neon comic CG character sweeping dynamically with a vacuum cleaner while bright yellow motion lines trail behind; cuts to a mossy bedroom turning into a 3D fairytale character surrounded by growing vines and fluttering birds.\n[Native Audio]: Energetic funk bassline, vacuum whoosh, and sparkling fairytale chimes as vines unfurl.\n\n[00:20-00:30] Shot 3 (Push In):\nAt a bathroom mirror cheek-tap, both subject and mirror reflection transform simultaneously into a delicate 2D classical Chinese gongbi ink-painted lady—who then seamlessly cooks with a wooden spatula in a modern kitchen and lifts a celadon rice-cooker lid at 00:22 to reveal a playful smiley brick egg.\n[Native Audio]: Crisp non-vocal 'pop' sound on mirror tap, gentle kitchen sizzle, and cheerful musical button.\n\n[Director & Continuity Guardrails]\n- Trigger every style change on an organic physical beat—leaf wipe at 00:04, back hitting carpet, cheek tap in bathroom mirror, and rice-cooker lid lift at 00:22.\n- Keep reflection geometry physically accurate in the bathroom mirror shot so both real subject and reflection morph to 2D gongbi style on the exact same frame.",
+      "markdownPath": "prompts/peephole-multi-style-edit-30s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/peephole-multi-style-edit-30s"
+    },
+    {
+      "slug": "arcane-rain-brawl-45s",
+      "title": "Arcane-Style Rain Bridge Brawler Duel (45s Stylized Action)",
+      "subtitle": "Fortiche 3D-meets-2D hand-painted gouache action alternating fast kinetic strikes and locked impact frames.",
+      "category": "Anime",
+      "durationSec": 45,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "Arcane Style",
+        "45s Fight",
+        "Hand-Painted 3D",
+        "happywan.cn Pick"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image1",
+          "label": "@Image1 (Gauntlet Brawler)",
+          "kind": "image",
+          "description": "Arcane-style sculpted 3D/2D hand-painted female brawler with glowing golden hex-gauntlet in rain-soaked Undercity gear"
+        },
+        {
+          "tag": "@Image2",
+          "label": "@Image2 (Heavy Hammer Brute)",
+          "kind": "image",
+          "description": "Towering riveted steampunk enforcer wielding a massive glowing warhammer on an industrial iron bridge"
+        }
+      ],
+      "shots": [
+        {
+          "id": "ar-1",
+          "startSec": 0,
+          "endSec": 15,
+          "camera": "Tracking",
+          "visual": "Rain-lashed riveted steampunk iron bridge shrouded in emerald-teal fog. @Image1 agile brawler sprints headlong across wet steel plates, igniting her glowing golden mechanical gauntlet as @Image2 hulking brute plants his boots and raises a colossal warhammer.",
+          "audio": "Pounding industrial rain, heavy metallic boot clangs, charging golden energy hum building into driving dark electronic percussion."
+        },
+        {
+          "id": "ar-2",
+          "startSec": 15,
+          "endSec": 30,
+          "camera": "Handheld",
+          "visual": "Fast-cut high-impact exchanges: @Image1 vaults over a devastating horizontal hammer swing that shatters bridge rivets, slamming a glowing golden uppercut into @Image2's armor—bursting sharp 2D hand-painted comic lightning arcs, flat orange impact planes, and dry-ink smoke strokes.",
+          "audio": "Thunderous steel-on-steel shockwave, crackling electric bursts, shattering rivets, and heavy grunting exertion."
+        },
+        {
+          "id": "ar-3",
+          "startSec": 30,
+          "endSec": 45,
+          "camera": "Push In",
+          "visual": "Both fighters skid across rain-slick iron in opposite directions; @Image1 slides beneath a final overhead slam, drives a supercharged gauntlet blast that sends @Image2 crashing backward through steam pipes, and holds a fierce backlit silhouette in pouring rain.",
+          "audio": "Explosive cinematic bass impact, hissing ruptured steam pipes, and pulsing synth climax fading into heavy rain."
+        }
+      ],
+      "directorNotes": [
+        "Specify sculpted 3D character volume layered with visible 2D gouache brush textures and sharp chiseled warm/cool facial shadows—forbid generic smooth 3D particle spheres.",
+        "Alternate fast camera pushes with crisp locked impact frames so every gauntlet clash and hammer slam feels heavyweight."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 45s · 16:9 · 1080P · Anime]\n\n[Reference Manifest]\n- @Image1 (image): Arcane-style sculpted 3D/2D hand-painted female brawler with glowing golden hex-gauntlet in rain-soaked Undercity gear\n- @Image2 (image): Towering riveted steampunk enforcer wielding a massive glowing warhammer on an industrial iron bridge\n\n[00:00-00:15] Shot 1 (Tracking):\nRain-lashed riveted steampunk iron bridge shrouded in emerald-teal fog. @Image1 agile brawler sprints headlong across wet steel plates, igniting her glowing golden mechanical gauntlet as @Image2 hulking brute plants his boots and raises a colossal warhammer.\n[Native Audio]: Pounding industrial rain, heavy metallic boot clangs, charging golden energy hum building into driving dark electronic percussion.\n\n[00:15-00:30] Shot 2 (Handheld):\nFast-cut high-impact exchanges: @Image1 vaults over a devastating horizontal hammer swing that shatters bridge rivets, slamming a glowing golden uppercut into @Image2's armor—bursting sharp 2D hand-painted comic lightning arcs, flat orange impact planes, and dry-ink smoke strokes.\n[Native Audio]: Thunderous steel-on-steel shockwave, crackling electric bursts, shattering rivets, and heavy grunting exertion.\n\n[00:30-00:45] Shot 3 (Push In):\nBoth fighters skid across rain-slick iron in opposite directions; @Image1 slides beneath a final overhead slam, drives a supercharged gauntlet blast that sends @Image2 crashing backward through steam pipes, and holds a fierce backlit silhouette in pouring rain.\n[Native Audio]: Explosive cinematic bass impact, hissing ruptured steam pipes, and pulsing synth climax fading into heavy rain.\n\n[Director & Continuity Guardrails]\n- Specify sculpted 3D character volume layered with visible 2D gouache brush textures and sharp chiseled warm/cool facial shadows—forbid generic smooth 3D particle spheres.\n- Alternate fast camera pushes with crisp locked impact frames so every gauntlet clash and hammer slam feels heavyweight.",
+      "markdownPath": "prompts/arcane-rain-brawl-45s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/arcane-rain-brawl-45s"
+    },
+    {
+      "slug": "silver-kitten-adventure-45s",
+      "title": "Silver Kitten's 5-Style Storybook Odyssey (45s Fantasy)",
+      "subtitle": "One kitten chases a golden fish across stop-motion attic, wet watercolor, 16-bit pixel art, ink cliff, and papercraft clouds.",
+      "category": "Anime",
+      "durationSec": 45,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "5 Art Styles",
+        "45s Storybook",
+        "Kitten Adventure",
+        "happywan.cn Pick"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image1",
+          "label": "@Image1 (Silver Kitten)",
+          "kind": "image",
+          "description": "Fluffy white-and-silver tabby kitten maintained consistently as the sole appearance anchor across all 5 art styles"
+        }
+      ],
+      "shots": [
+        {
+          "id": "sk-a1",
+          "startSec": 0,
+          "endSec": 15,
+          "camera": "Push In",
+          "visual": "Warm miniature stop-motion attic: @Image1 fluffy silver kitten peers curiously over a worn leather storybook as a glowing glass marble containing a tiny golden fish rolls open onto the pages, pulling the kitten seamlessly into a luminous wet-on-wet watercolor forest stream.",
+          "audio": "Gentle celesta music box, soft wooden floor creaks, delicate water splash, and whimsical orchestral strings."
+        },
+        {
+          "id": "sk-a2",
+          "startSec": 15,
+          "endSec": 30,
+          "camera": "Tracking",
+          "visual": "Chasing the golden fish swept by rapid currents, @Image1 bounds across a sparkling 16-bit pixel-art sky ruin before diving seamlessly into dramatic black-and-white Chinese ink-wash cliffs where swirling brushwork carries both hero and fish across the chasm.",
+          "audio": "Playful chiptune arpeggios blending organically into sweeping guzheng glissandos and rushing canyon wind."
+        },
+        {
+          "id": "sk-a3",
+          "startSec": 30,
+          "endSec": 45,
+          "camera": "Crane Up",
+          "visual": "Emerging into glowing layered papercraft clouds, @Image1 gently nudges the golden fish back into a floating paper moon lantern—igniting warm amber light across the entire open storybook world as the kitten curls up peacefully.",
+          "audio": "Warm glowing harp chord, soft contented kitten purr, and tender storybook lullaby fadeout."
+        }
+      ],
+      "directorNotes": [
+        "Drive every style transition directly through physical motion (leaping into pages, splashing rapids, falling into clouds) rather than pausing to showcase styles.",
+        "Convey emotion purely through ear twitches, paw weight, and gaze—zero dialogue or human-like exaggerated acting."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 45s · 16:9 · 1080P · Anime]\n\n[Reference Manifest]\n- @Image1 (image): Fluffy white-and-silver tabby kitten maintained consistently as the sole appearance anchor across all 5 art styles\n\n[00:00-00:15] Shot 1 (Push In):\nWarm miniature stop-motion attic: @Image1 fluffy silver kitten peers curiously over a worn leather storybook as a glowing glass marble containing a tiny golden fish rolls open onto the pages, pulling the kitten seamlessly into a luminous wet-on-wet watercolor forest stream.\n[Native Audio]: Gentle celesta music box, soft wooden floor creaks, delicate water splash, and whimsical orchestral strings.\n\n[00:15-00:30] Shot 2 (Tracking):\nChasing the golden fish swept by rapid currents, @Image1 bounds across a sparkling 16-bit pixel-art sky ruin before diving seamlessly into dramatic black-and-white Chinese ink-wash cliffs where swirling brushwork carries both hero and fish across the chasm.\n[Native Audio]: Playful chiptune arpeggios blending organically into sweeping guzheng glissandos and rushing canyon wind.\n\n[00:30-00:45] Shot 3 (Crane Up):\nEmerging into glowing layered papercraft clouds, @Image1 gently nudges the golden fish back into a floating paper moon lantern—igniting warm amber light across the entire open storybook world as the kitten curls up peacefully.\n[Native Audio]: Warm glowing harp chord, soft contented kitten purr, and tender storybook lullaby fadeout.\n\n[Director & Continuity Guardrails]\n- Drive every style transition directly through physical motion (leaping into pages, splashing rapids, falling into clouds) rather than pausing to showcase styles.\n- Convey emotion purely through ear twitches, paw weight, and gaze—zero dialogue or human-like exaggerated acting.",
+      "markdownPath": "prompts/silver-kitten-adventure-45s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/silver-kitten-adventure-45s"
+    },
+    {
+      "slug": "cyborg-afterimage-escape-15s",
+      "title": "Cyborg Glitch-Afterimage Breakout (15s Sci-Fi VFX)",
+      "subtitle": "6-shot high-speed sci-fi combat using diegetic horizontal glitch afterimages to outmaneuver a heavy armored pursuer.",
+      "category": "Anime",
+      "durationSec": 15,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "Sci-Fi VFX",
+        "Glitch Combat",
+        "15s Action",
+        "happywan.cn Pick"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image1",
+          "label": "@Image1 (Dual Cyborgs & Lab Corridor)",
+          "kind": "image",
+          "description": "Agile light-grey armored synth on left vs bulky matte-black heavy armed cyborg on right inside a cold white backlit wet corridor"
+        }
+      ],
+      "shots": [
+        {
+          "id": "cy-1",
+          "startSec": 0,
+          "endSec": 5,
+          "camera": "Tracking",
+          "visual": "Cold backlit sterile maintenance corridor with reflective wet concrete floor (@Image1). The agile light-grey cyborg sprints forward kicking up water spray while the heavy matte-black armed cyborg fires suppressing bursts from behind.",
+          "audio": "Splashing synthetic footsteps, crisp suppressed plasma bursts echoing down metal walls, tense metallic bass pulse."
+        },
+        {
+          "id": "cy-2",
+          "startSec": 5,
+          "endSec": 10,
+          "camera": "Handheld",
+          "visual": "Mid-dodge, the grey cyborg triggers a horizontal spatial glitch tear—leaving a shimmering decoy afterimage that absorbs the black brute's heavy shot while the real synth reappears on the flank in close quarters.",
+          "audio": "Sharp digital phase-shift tear, heavy armor ricochet, hydraulic servo snap."
+        },
+        {
+          "id": "cy-3",
+          "startSec": 10,
+          "endSec": 15,
+          "camera": "Push In",
+          "visual": "After taking a glancing blow, the light-grey cyborg hooks the heavy pursuer's weapon arm, pivots into a crisp kinetic counter-strike, and glitches cleanly through the corridor blast door into cold white backlight.",
+          "audio": "Heavy metallic impact crunch, pressurized blast-door hiss, and crisp sub-bass synth cut."
+        }
+      ],
+      "directorNotes": [
+        "Treat glitch tearing strictly as a diegetic combat rule applied to characters, weapons, and decoy afterimages—never as a cheap full-screen transition filter.",
+        "Lock the light-grey agile synth's silhouette and the heavy black pursuer's weapon strictly to @Image1 across all 6 cuts."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 15s · 16:9 · 1080P · Anime]\n\n[Reference Manifest]\n- @Image1 (image): Agile light-grey armored synth on left vs bulky matte-black heavy armed cyborg on right inside a cold white backlit wet corridor\n\n[00:00-00:05] Shot 1 (Tracking):\nCold backlit sterile maintenance corridor with reflective wet concrete floor (@Image1). The agile light-grey cyborg sprints forward kicking up water spray while the heavy matte-black armed cyborg fires suppressing bursts from behind.\n[Native Audio]: Splashing synthetic footsteps, crisp suppressed plasma bursts echoing down metal walls, tense metallic bass pulse.\n\n[00:05-00:10] Shot 2 (Handheld):\nMid-dodge, the grey cyborg triggers a horizontal spatial glitch tear—leaving a shimmering decoy afterimage that absorbs the black brute's heavy shot while the real synth reappears on the flank in close quarters.\n[Native Audio]: Sharp digital phase-shift tear, heavy armor ricochet, hydraulic servo snap.\n\n[00:10-00:15] Shot 3 (Push In):\nAfter taking a glancing blow, the light-grey cyborg hooks the heavy pursuer's weapon arm, pivots into a crisp kinetic counter-strike, and glitches cleanly through the corridor blast door into cold white backlight.\n[Native Audio]: Heavy metallic impact crunch, pressurized blast-door hiss, and crisp sub-bass synth cut.\n\n[Director & Continuity Guardrails]\n- Treat glitch tearing strictly as a diegetic combat rule applied to characters, weapons, and decoy afterimages—never as a cheap full-screen transition filter.\n- Lock the light-grey agile synth's silhouette and the heavy black pursuer's weapon strictly to @Image1 across all 6 cuts.",
+      "markdownPath": "prompts/cyborg-afterimage-escape-15s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/cyborg-afterimage-escape-15s"
+    },
+    {
+      "slug": "card-to-supercar-transform-15s",
+      "title": "Playing Card to Cyber-Neon Supercar (15s Pre-Vis Ad)",
+      "subtitle": "Motion-referenced cyber showroom spot turning two flicked cards into a gleaming supercar reveal.",
+      "category": "Commercial Ad",
+      "durationSec": 15,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "Auto Commercial",
+        "Cyber Neon",
+        "Motion Transfer",
+        "happywan.cn Pick"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Video1",
+          "label": "@Video1 (Motion & Blocking Guide)",
+          "kind": "video",
+          "description": "White-box pre-vis motion guide controlling exact hand card-flick timing, camera whip, and occlusion transition"
+        },
+        {
+          "tag": "@Image1",
+          "label": "@Image1 (Host & Glowing Cards)",
+          "kind": "image",
+          "description": "Stylish presenter in sleek black top holding two glowing cyber cards inside a cyan-and-magenta neon showroom"
+        },
+        {
+          "tag": "@Image2",
+          "label": "@Image2 (Hero Supercar)",
+          "kind": "image",
+          "description": "Sculpted futuristic sports car gleaming on dark reflective showroom floor beneath neon rings"
+        }
+      ],
+      "shots": [
+        {
+          "id": "cs-t1",
+          "startSec": 0,
+          "endSec": 5,
+          "camera": "Push In",
+          "visual": "Dark cyber-neon showroom lined with glowing cyan pillars and a pulsing magenta ring reflected on mirror-black flooring. Stylish presenter (@Image1) turns smoothly toward the lens following @Video1 rhythm, displaying two sleek luminous cards between her fingertips.",
+          "audio": "Deep pulsing electronic synth pad, crisp card-snap foley, rising neon shimmer."
+        },
+        {
+          "id": "cs-t2",
+          "startSec": 5,
+          "endSec": 10,
+          "camera": "Tracking",
+          "visual": "With a crisp wrist flick locked to @Video1, the cards whip directly across the lens as a seamless foreground occlusion transition—expanding instantly into gleaming metallic bodywork and glowing LED headlights of @Image2 supercar.",
+          "audio": "Sharp electric whoosh, bass drop impact, and roaring twin-turbo ignition pulse."
+        },
+        {
+          "id": "cs-t3",
+          "startSec": 10,
+          "endSec": 15,
+          "camera": "Orbit",
+          "visual": "Low-angle commercial orbit sweeping around @Image2 supercar's sculpted carbon curves bathed in cyan-and-magenta light strips, locking crisp showroom reflections cleanly to the final frame.",
+          "audio": "Clean electronic beat outro resolving with subtle turbine whine."
+        }
+      ],
+      "directorNotes": [
+        "Follow @Video1 strictly for hand timing, card spacing, and foreground wipe speed so the transformation feels physically magical rather than morphed.",
+        "Keep crisp cyan-and-magenta neon floor reflections continuous across both the presenter shot and the supercar reveal."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 15s · 16:9 · 1080P · Commercial Ad]\n\n[Reference Manifest]\n- @Video1 (video): White-box pre-vis motion guide controlling exact hand card-flick timing, camera whip, and occlusion transition\n- @Image1 (image): Stylish presenter in sleek black top holding two glowing cyber cards inside a cyan-and-magenta neon showroom\n- @Image2 (image): Sculpted futuristic sports car gleaming on dark reflective showroom floor beneath neon rings\n\n[00:00-00:05] Shot 1 (Push In):\nDark cyber-neon showroom lined with glowing cyan pillars and a pulsing magenta ring reflected on mirror-black flooring. Stylish presenter (@Image1) turns smoothly toward the lens following @Video1 rhythm, displaying two sleek luminous cards between her fingertips.\n[Native Audio]: Deep pulsing electronic synth pad, crisp card-snap foley, rising neon shimmer.\n\n[00:05-00:10] Shot 2 (Tracking):\nWith a crisp wrist flick locked to @Video1, the cards whip directly across the lens as a seamless foreground occlusion transition—expanding instantly into gleaming metallic bodywork and glowing LED headlights of @Image2 supercar.\n[Native Audio]: Sharp electric whoosh, bass drop impact, and roaring twin-turbo ignition pulse.\n\n[00:10-00:15] Shot 3 (Orbit):\nLow-angle commercial orbit sweeping around @Image2 supercar's sculpted carbon curves bathed in cyan-and-magenta light strips, locking crisp showroom reflections cleanly to the final frame.\n[Native Audio]: Clean electronic beat outro resolving with subtle turbine whine.\n\n[Director & Continuity Guardrails]\n- Follow @Video1 strictly for hand timing, card spacing, and foreground wipe speed so the transformation feels physically magical rather than morphed.\n- Keep crisp cyan-and-magenta neon floor reflections continuous across both the presenter shot and the supercar reveal.",
+      "markdownPath": "prompts/card-to-supercar-transform-15s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/card-to-supercar-transform-15s"
+    },
+    {
+      "slug": "color-shift-fringe-bag-15s",
+      "title": "Color-Shifting Leather Fringe Handbag (15s Luxury Ad)",
+      "subtitle": "Fixed one-take luxury tabletop ad where a fringe handbag shakes like a playful puppy to shift colorways and bloom the entire garden.",
+      "category": "Commercial Ad",
+      "durationSec": 15,
+      "aspectRatio": "9:16",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "Luxury Fashion",
+        "Colorway Morph",
+        "9:16 Tabletop",
+        "happywan.cn Pick"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image1",
+          "label": "@Image1 (Smoke-Purple Fringe Bag)",
+          "kind": "image",
+          "description": "Centered smoke-purple calfskin leather fringe handbag on a fluted warm stone pedestal amid pastel flowers"
+        }
+      ],
+      "shots": [
+        {
+          "id": "fb-1",
+          "startSec": 0,
+          "endSec": 5,
+          "camera": "Static",
+          "visual": "Locked 9:16 tabletop hero composition matching @Image1: smoke-purple grained leather fringe handbag stands centered on a fluted warm stone plinth surrounded by pastel wildflowers under a lilac sky. After one still beat, the top handle shivers and the bag twists briskly left-right like a playful puppy shaking off water.",
+          "audio": "Soft sunlit breeze, delicate supple leather rustle, playful crisp fringe swish."
+        },
+        {
+          "id": "fb-2",
+          "startSec": 5,
+          "endSec": 10,
+          "camera": "Static",
+          "visual": "With each whip of the leather fringe (lagging half a beat behind the bag body), fine violet pigment dust sheds cleanly off the tips—revealing fresh butter-yellow leather climbing up the strands and body while surrounding flower petals ripple outward into lemon and soft gold.",
+          "audio": "Crystalline shimmering chimes synced to pigment mist release, bright uplifting marimba swell."
+        },
+        {
+          "id": "fb-3",
+          "startSec": 10,
+          "endSec": 15,
+          "camera": "Static",
+          "visual": "A second crisp shake settles the handbag cleanly back into poised stillness on the pedestal in its luminous new colorway as the sunlit golden sky and matching floral bokeh softly breathe around the crisp leather grain.",
+          "audio": "Gentle leather settle and single warm harp harmonic sustaining cleanly."
+        }
+      ],
+      "directorNotes": [
+        "Keep the camera 100% locked on the fluted stone pedestal so the playful leather fringe whip-lag and color-particle wave become the unmistakable hero.",
+        "Let the color shift cascade outward sequentially—from fringe tips to bag body, then nearby petals, then distant blooms and sky gradient."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 15s · 9:16 · 1080P · Commercial Ad]\n\n[Reference Manifest]\n- @Image1 (image): Centered smoke-purple calfskin leather fringe handbag on a fluted warm stone pedestal amid pastel flowers\n\n[00:00-00:05] Shot 1 (Static):\nLocked 9:16 tabletop hero composition matching @Image1: smoke-purple grained leather fringe handbag stands centered on a fluted warm stone plinth surrounded by pastel wildflowers under a lilac sky. After one still beat, the top handle shivers and the bag twists briskly left-right like a playful puppy shaking off water.\n[Native Audio]: Soft sunlit breeze, delicate supple leather rustle, playful crisp fringe swish.\n\n[00:05-00:10] Shot 2 (Static):\nWith each whip of the leather fringe (lagging half a beat behind the bag body), fine violet pigment dust sheds cleanly off the tips—revealing fresh butter-yellow leather climbing up the strands and body while surrounding flower petals ripple outward into lemon and soft gold.\n[Native Audio]: Crystalline shimmering chimes synced to pigment mist release, bright uplifting marimba swell.\n\n[00:10-00:15] Shot 3 (Static):\nA second crisp shake settles the handbag cleanly back into poised stillness on the pedestal in its luminous new colorway as the sunlit golden sky and matching floral bokeh softly breathe around the crisp leather grain.\n[Native Audio]: Gentle leather settle and single warm harp harmonic sustaining cleanly.\n\n[Director & Continuity Guardrails]\n- Keep the camera 100% locked on the fluted stone pedestal so the playful leather fringe whip-lag and color-particle wave become the unmistakable hero.\n- Let the color shift cascade outward sequentially—from fringe tips to bag body, then nearby petals, then distant blooms and sky gradient.",
+      "markdownPath": "prompts/color-shift-fringe-bag-15s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/color-shift-fringe-bag-15s"
+    },
+    {
+      "slug": "female-knight-epic-30s",
+      "title": "The Female Knight: Rembrandt-Lit IMAX Epic (30s Pure T2V)",
+      "subtitle": "Zero-reference text-anchored IMAX 2.39:1 epic with Panavision C-series optics, windblown cloth, and battle aftermath tension.",
+      "category": "Cinematic Film",
+      "durationSec": 30,
+      "aspectRatio": "21:9",
+      "resolution": "1080P",
+      "mode": "t2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "Pure Text-to-Video",
+        "IMAX 21:9",
+        "Rembrandt Light",
+        "happywan.cn Pick"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Audio1",
+          "label": "@Audio1 (Epic Cold Dawn Score)",
+          "kind": "audio",
+          "description": "Sparse low war-horn resonance, whistling cold battlefield wind, and fluttering torn linen banner"
+        }
+      ],
+      "shots": [
+        {
+          "id": "fk-1",
+          "startSec": 0,
+          "endSec": 10,
+          "camera": "Orbit",
+          "visual": "IMAX 21:9 Panavision C-series close-up in cold battle-aftermath dawn. Continuous slow 180-degree reverse orbit around a battle-worn, short-haired female knight with mud-streaked cheekbones, windblown strands, and a torn white cloth strip whipping across foreground bokeh under stark Rembrandt side light.",
+          "audio": "Howling cold morning wind, snapping cloth ribbon, deep restrained low cello drone (@Audio1)."
+        },
+        {
+          "id": "fk-2",
+          "startSec": 10,
+          "endSec": 20,
+          "camera": "Handheld",
+          "visual": "Sudden staccato flash-cuts reveal advancing silhouettes of enemy riders emerging through drifting gray ash and mist, intercut with the knight's subtle composed eye-narrowing micro-expression and gloved hand tightening on weathered steel.",
+          "audio": "Distant muffled hoofbeats and metallic armor clink cutting sharply against heavy breathing and tense low war horn."
+        },
+        {
+          "id": "fk-3",
+          "startSec": 20,
+          "endSec": 30,
+          "camera": "Push In",
+          "visual": "Measured push-in back to the female knight standing resolute in smoking morning mist, pale sunlight catching steel armor scratches and stoic eyes locked squarely ahead.",
+          "audio": "Solitary resonant brass note fading slowly into stark battlefield wind."
+        }
+      ],
+      "directorNotes": [
+        "Demonstrates pure T2V character consistency: write one detailed, immutable facial-and-wardrobe anchor paragraph upfront and reference it cleanly across every beat.",
+        "Pair high-contrast Rembrandt side lighting with shallow f/1.4 Panavision focus falloff and restrained cold-dawn color grading."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 30s · 21:9 · 1080P · Cinematic Film]\n\n[Reference Manifest]\n- @Audio1 (audio): Sparse low war-horn resonance, whistling cold battlefield wind, and fluttering torn linen banner\n\n[00:00-00:10] Shot 1 (Orbit):\nIMAX 21:9 Panavision C-series close-up in cold battle-aftermath dawn. Continuous slow 180-degree reverse orbit around a battle-worn, short-haired female knight with mud-streaked cheekbones, windblown strands, and a torn white cloth strip whipping across foreground bokeh under stark Rembrandt side light.\n[Native Audio]: Howling cold morning wind, snapping cloth ribbon, deep restrained low cello drone (@Audio1).\n\n[00:10-00:20] Shot 2 (Handheld):\nSudden staccato flash-cuts reveal advancing silhouettes of enemy riders emerging through drifting gray ash and mist, intercut with the knight's subtle composed eye-narrowing micro-expression and gloved hand tightening on weathered steel.\n[Native Audio]: Distant muffled hoofbeats and metallic armor clink cutting sharply against heavy breathing and tense low war horn.\n\n[00:20-00:30] Shot 3 (Push In):\nMeasured push-in back to the female knight standing resolute in smoking morning mist, pale sunlight catching steel armor scratches and stoic eyes locked squarely ahead.\n[Native Audio]: Solitary resonant brass note fading slowly into stark battlefield wind.\n\n[Director & Continuity Guardrails]\n- Demonstrates pure T2V character consistency: write one detailed, immutable facial-and-wardrobe anchor paragraph upfront and reference it cleanly across every beat.\n- Pair high-contrast Rembrandt side lighting with shallow f/1.4 Panavision focus falloff and restrained cold-dawn color grading.",
+      "markdownPath": "prompts/female-knight-epic-30s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/female-knight-epic-30s"
+    },
+    {
+      "slug": "traditional-lion-dance-30s",
+      "title": "Golden-Hour Traditional Lion Dance (30s IMAX Heritage Film)",
+      "subtitle": "Volumetric 45-degree sunset shafts illuminating crimson and golden dancing lions with realistic fur physics and gong percussion.",
+      "category": "Short Drama",
+      "durationSec": 30,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "t2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "Cultural Heritage",
+        "Volumetric Light",
+        "Fur Physics",
+        "happywan.cn Pick"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Audio1",
+          "label": "@Audio1 (Lion Dance Drums & Cymbals)",
+          "kind": "audio",
+          "description": "Festive traditional southern Chinese lion-dance bass drum, brass gongs, and crashing cymbals"
+        }
+      ],
+      "shots": [
+        {
+          "id": "ld-1",
+          "startSec": 0,
+          "endSec": 10,
+          "camera": "Push In",
+          "visual": "IMAX 16:9 magic-hour establishing shot across a traditional bluestone courtyard framed by curved Chinese temple eaves and crimson lanterns. Two ornate dancing lions—one vermilion red, one imperial gold—crouch and awaken inside dramatic 45-degree volumetric sunbeams filled with shimmering dust.",
+          "audio": "@Audio1 deep awakening bass drum rolls, crisp brass gong strikes, and festive courtyard murmur."
+        },
+        {
+          "id": "ld-2",
+          "startSec": 10,
+          "endSec": 20,
+          "camera": "Tracking",
+          "visual": "Kinetic low-angle tracking circles both lions as they rear high onto hind legs, blinking expressive painted eyes and shaking shimmering gold embroidery and white fur manes through sunlit golden haze.",
+          "audio": "Accelerating synchronized lion-dance drum cadence, clashing brass cymbals, and joyful crowd cheers."
+        },
+        {
+          "id": "ld-3",
+          "startSec": 20,
+          "endSec": 30,
+          "camera": "Crane Up",
+          "visual": "Both crimson and golden lions execute a triumphant synchronized leap catching warm golden rim light across every tassel before landing proudly side-by-side beneath swaying red lanterns.",
+          "audio": "Climax drum flourish and ringing final brass cymbal crash echoing across the courtyard."
+        }
+      ],
+      "directorNotes": [
+        "Anchor 45-degree magic-hour backlighting with floating courtyard dust motes so every lion leap glows with crisp golden rim light.",
+        "Sync dynamic head blinks, ear shakes, and high-pole leaps directly to live drum rolls and cymbal crashes."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 30s · 16:9 · 1080P · Short Drama]\n\n[Reference Manifest]\n- @Audio1 (audio): Festive traditional southern Chinese lion-dance bass drum, brass gongs, and crashing cymbals\n\n[00:00-00:10] Shot 1 (Push In):\nIMAX 16:9 magic-hour establishing shot across a traditional bluestone courtyard framed by curved Chinese temple eaves and crimson lanterns. Two ornate dancing lions—one vermilion red, one imperial gold—crouch and awaken inside dramatic 45-degree volumetric sunbeams filled with shimmering dust.\n[Native Audio]: @Audio1 deep awakening bass drum rolls, crisp brass gong strikes, and festive courtyard murmur.\n\n[00:10-00:20] Shot 2 (Tracking):\nKinetic low-angle tracking circles both lions as they rear high onto hind legs, blinking expressive painted eyes and shaking shimmering gold embroidery and white fur manes through sunlit golden haze.\n[Native Audio]: Accelerating synchronized lion-dance drum cadence, clashing brass cymbals, and joyful crowd cheers.\n\n[00:20-00:30] Shot 3 (Crane Up):\nBoth crimson and golden lions execute a triumphant synchronized leap catching warm golden rim light across every tassel before landing proudly side-by-side beneath swaying red lanterns.\n[Native Audio]: Climax drum flourish and ringing final brass cymbal crash echoing across the courtyard.\n\n[Director & Continuity Guardrails]\n- Anchor 45-degree magic-hour backlighting with floating courtyard dust motes so every lion leap glows with crisp golden rim light.\n- Sync dynamic head blinks, ear shakes, and high-pole leaps directly to live drum rolls and cymbal crashes.",
+      "markdownPath": "prompts/traditional-lion-dance-30s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/traditional-lion-dance-30s"
+    },
+    {
+      "slug": "balloon-horse-nyc-dance-30s",
+      "title": "Surreal NYC Street Balloon-Horse Dance (30s Viral TVC)",
+      "subtitle": "Crisp sunlit New York dark-comedy commercial pairing deadpan acting, vibrant wardrobe, and surreal balloon choreography.",
+      "category": "E-commerce UGC",
+      "durationSec": 30,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "t2v",
+      "nativeAudio": true,
+      "audioLanguage": "Ambient & SFX Only",
+      "tags": [
+        "Surreal TVC",
+        "Viral Comedy",
+        "NYC Street",
+        "happywan.cn Pick"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Audio1",
+          "label": "@Audio1 (Original Funky Groove)",
+          "kind": "audio",
+          "description": "Original quirky upbeat bassline blended with authentic New York traffic hum and cooing pigeons"
+        }
+      ],
+      "shots": [
+        {
+          "id": "bh-nyc1",
+          "startSec": 0,
+          "endSec": 10,
+          "camera": "Tracking",
+          "visual": "Crystal-clear sunlit New York City street corner with yellow taxis and red-brick townhouses. A stylish blonde pedestrian in a lemon beret and cobalt coat freezes mid-step watching a deadpan man in a bright yellow suit sit calmly on a bench beside an unexpectedly huge glossy balloon horse.",
+          "audio": "Authentic New York street ambience, passing yellow cab horn, cooing pigeons, and quirky original bass groove (@Audio1)."
+        },
+        {
+          "id": "bh-nyc2",
+          "startSec": 10,
+          "endSec": 20,
+          "camera": "Handheld",
+          "visual": "Without breaking a serious expression, the yellow-suited man leaps up as giant colorful balloon horses bounce and prance rhythmically down the sunlit sidewalk with realistic shiny latex reflections and crisp shadow contact on concrete.",
+          "audio": "Playful upbeat rhythmic groove, squeaky latex bounce foley, and stunned pedestrian gasp."
+        },
+        {
+          "id": "bh-nyc3",
+          "startSec": 20,
+          "endSec": 30,
+          "camera": "Push In",
+          "visual": "The surreal street dance swells into an absurdly joyful sunlit Manhattan block-party tableau before landing on a deadpan close-up wink framed cleanly against crisp blue city skies.",
+          "audio": "Snappy original brass-and-drum commercial sting ending cleanly on the beat."
+        }
+      ],
+      "directorNotes": [
+        "Enforce crisp, clean daylight color science (explicitly forbidding muddy yellow/grey tint) so bold yellow, cobalt blue, and NYC red brick pop like a high-budget Super Bowl TVC.",
+        "Ground absurd surreal elements with completely deadpan, naturalistic bystander reactions for maximum comedic punch."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 30s · 16:9 · 1080P · E-commerce UGC]\n\n[Reference Manifest]\n- @Audio1 (audio): Original quirky upbeat bassline blended with authentic New York traffic hum and cooing pigeons\n\n[00:00-00:10] Shot 1 (Tracking):\nCrystal-clear sunlit New York City street corner with yellow taxis and red-brick townhouses. A stylish blonde pedestrian in a lemon beret and cobalt coat freezes mid-step watching a deadpan man in a bright yellow suit sit calmly on a bench beside an unexpectedly huge glossy balloon horse.\n[Native Audio]: Authentic New York street ambience, passing yellow cab horn, cooing pigeons, and quirky original bass groove (@Audio1).\n\n[00:10-00:20] Shot 2 (Handheld):\nWithout breaking a serious expression, the yellow-suited man leaps up as giant colorful balloon horses bounce and prance rhythmically down the sunlit sidewalk with realistic shiny latex reflections and crisp shadow contact on concrete.\n[Native Audio]: Playful upbeat rhythmic groove, squeaky latex bounce foley, and stunned pedestrian gasp.\n\n[00:20-00:30] Shot 3 (Push In):\nThe surreal street dance swells into an absurdly joyful sunlit Manhattan block-party tableau before landing on a deadpan close-up wink framed cleanly against crisp blue city skies.\n[Native Audio]: Snappy original brass-and-drum commercial sting ending cleanly on the beat.\n\n[Director & Continuity Guardrails]\n- Enforce crisp, clean daylight color science (explicitly forbidding muddy yellow/grey tint) so bold yellow, cobalt blue, and NYC red brick pop like a high-budget Super Bowl TVC.\n- Ground absurd surreal elements with completely deadpan, naturalistic bystander reactions for maximum comedic punch.",
+      "markdownPath": "prompts/balloon-horse-nyc-dance-30s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/balloon-horse-nyc-dance-30s"
+    },
+    {
+      "slug": "manga-storyboard-sakuga-45s",
+      "title": "Manga Storyboard to 45s Sakuga Anime Battle (Impact Frame Finale)",
+      "subtitle": "2 color character sheets + 12 bubble-free B&W 3-panel manga strips transformed into a 24-cut 45s shonen battle with monochrome impact frame.",
+      "category": "Anime",
+      "durationSec": 45,
+      "aspectRatio": "16:9",
+      "resolution": "1080P",
+      "mode": "r2v",
+      "nativeAudio": true,
+      "audioLanguage": "Japanese & SFX",
+      "tags": [
+        "Manga to Anime",
+        "45s Sakuga",
+        "Impact Frame",
+        "Higgsfield Showcase"
+      ],
+      "referenceAssets": [
+        {
+          "tag": "@Image1",
+          "label": "@Image1 (White-Suited Fighter Color Key)",
+          "kind": "image",
+          "description": "Color character turnaround sheet: silver-white spiky hair, crisp white suit jacket, dark crimson inner shirt, piercing eyes"
+        },
+        {
+          "tag": "@Image2",
+          "label": "@Image2 (Black-Haired Rival Color Key)",
+          "kind": "image",
+          "description": "Color character turnaround sheet: slicked-back jet-black hair, dark navy coat, white shirt, violet tie"
+        },
+        {
+          "tag": "@Image3",
+          "label": "@Image3–@Image14 (12 Bubble-Free 3-Panel B&W Manga Strips)",
+          "kind": "image",
+          "description": "Sequential 3-panel horizontal black-and-white manga storyboard strips with all speech bubbles and text stripped"
+        }
+      ],
+      "shots": [
+        {
+          "id": "ms-1",
+          "startSec": 0,
+          "endSec": 12,
+          "camera": "Handheld",
+          "visual": "Follow @Image3–@Image5 sequentially with hard cuts: inside a dim concrete warehouse, @Image1 pins @Image2 delivering rapid kinetic punches; @Image2 wipes blood with a sinister grin and fires a blinding energy beam launching @Image1 backward through concrete pillars into the sunset sky.",
+          "audio": "Heavy anime punch impacts, concrete shattering, high-pitched energy charge, fierce Japanese vocal line."
+        },
+        {
+          "id": "ms-2",
+          "startSec": 12,
+          "endSec": 26,
+          "camera": "Tracking",
+          "visual": "Follow @Image6–@Image8: high-speed aerial tracking as @Image1 hurtles backward through a towering glass skyscraper curtain wall with a circular shockwave ring; the building collapses in dust; embedded in a shattered concrete crater, @Image1 throws his head back laughing maniacally.",
+          "audio": "Howling wind at altitude, roaring glass curtain implosion, collapsing rubble, raw unhinged maniacal laughter."
+        },
+        {
+          "id": "ms-3",
+          "startSec": 26,
+          "endSec": 39,
+          "camera": "Crane Up",
+          "visual": "Follow @Image9–@Image12: @Image1 raises his bloodied hand skyward against dusk clouds; hard cut to outer space as a colossal flaming meteor tears through the atmosphere and rips open swirling storm clouds above downtown; macro whip-pan to @Image2's trembling dilated pupils reflecting the descending fireball.",
+          "audio": "Deep sub-bass atmospheric rumble, ripping wind vortex, rising orchestral tension strings."
+        },
+        {
+          "id": "ms-4",
+          "startSec": 39,
+          "endSec": 45,
+          "camera": "Static",
+          "visual": "Follow @Image13–@Image14: at 00:39 flash a stark pure black-and-white hand-drawn monochrome anime impact frame of the city skyline silhouette and shockwave dome for 1.5 seconds, then explode back into saturated fiery orange-gold color as a colossal mushroom cloud and supersonic shockwave ring engulf the metropolis.",
+          "audio": "0.8-second sudden dead silence on the white impact frame, followed by a deafening nuclear detonation shockwave and epic orchestral brass finale."
+        }
+      ],
+      "directorNotes": [
+        "Always pair black-and-white manga panels with 2 dedicated color character turnaround sheets (@Image1/@Image2) so suit and hair colors never drift across 45 seconds.",
+        "Strip every speech bubble, text box, and comic gutter border; explicitly declare 'hard cuts' and 'zero comic panel borders' so HappyWan edits like a real TV anime.",
+        "Script a dedicated 1.5-second pure black-and-white 'monochrome impact frame' at 00:39–00:41 paired with 0.8s dead silence right before the nuclear detonation boom."
+      ],
+      "copyablePrompt": "[HAPPYWAN DIRECTOR SPEC · 45s · 16:9 · 1080P · Anime]\n\n[Reference Manifest]\n- @Image1 (image): Color character turnaround sheet: silver-white spiky hair, crisp white suit jacket, dark crimson inner shirt, piercing eyes\n- @Image2 (image): Color character turnaround sheet: slicked-back jet-black hair, dark navy coat, white shirt, violet tie\n- @Image3 (image): Sequential 3-panel horizontal black-and-white manga storyboard strips with all speech bubbles and text stripped\n\n[00:00-00:12] Shot 1 (Handheld):\nFollow @Image3–@Image5 sequentially with hard cuts: inside a dim concrete warehouse, @Image1 pins @Image2 delivering rapid kinetic punches; @Image2 wipes blood with a sinister grin and fires a blinding energy beam launching @Image1 backward through concrete pillars into the sunset sky.\n[Native Audio]: Heavy anime punch impacts, concrete shattering, high-pitched energy charge, fierce Japanese vocal line.\n\n[00:12-00:26] Shot 2 (Tracking):\nFollow @Image6–@Image8: high-speed aerial tracking as @Image1 hurtles backward through a towering glass skyscraper curtain wall with a circular shockwave ring; the building collapses in dust; embedded in a shattered concrete crater, @Image1 throws his head back laughing maniacally.\n[Native Audio]: Howling wind at altitude, roaring glass curtain implosion, collapsing rubble, raw unhinged maniacal laughter.\n\n[00:26-00:39] Shot 3 (Crane Up):\nFollow @Image9–@Image12: @Image1 raises his bloodied hand skyward against dusk clouds; hard cut to outer space as a colossal flaming meteor tears through the atmosphere and rips open swirling storm clouds above downtown; macro whip-pan to @Image2's trembling dilated pupils reflecting the descending fireball.\n[Native Audio]: Deep sub-bass atmospheric rumble, ripping wind vortex, rising orchestral tension strings.\n\n[00:39-00:45] Shot 4 (Static):\nFollow @Image13–@Image14: at 00:39 flash a stark pure black-and-white hand-drawn monochrome anime impact frame of the city skyline silhouette and shockwave dome for 1.5 seconds, then explode back into saturated fiery orange-gold color as a colossal mushroom cloud and supersonic shockwave ring engulf the metropolis.\n[Native Audio]: 0.8-second sudden dead silence on the white impact frame, followed by a deafening nuclear detonation shockwave and epic orchestral brass finale.\n\n[Director & Continuity Guardrails]\n- Always pair black-and-white manga panels with 2 dedicated color character turnaround sheets (@Image1/@Image2) so suit and hair colors never drift across 45 seconds.\n- Strip every speech bubble, text box, and comic gutter border; explicitly declare 'hard cuts' and 'zero comic panel borders' so HappyWan edits like a real TV anime.\n- Script a dedicated 1.5-second pure black-and-white 'monochrome impact frame' at 00:39–00:41 paired with 0.8s dead silence right before the nuclear detonation boom.",
+      "markdownPath": "prompts/manga-storyboard-sakuga-45s.md",
+      "liveVideoUrl": "https://tryhappywan.app/en/happywan-prompts/manga-storyboard-sakuga-45s"
+    }
+  ]
+}
