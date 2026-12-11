@@ -2,8 +2,9 @@
 
 [![Prompt Grader](https://img.shields.io/badge/Free%20Tool-0--100%20Prompt%20Grader-E5481F?style=flat-square)](https://happywanprompt.com/en/grader)
 [![Fine-Tuner](https://img.shields.io/badge/Workbench-Live%20Fine--Tuner-141413?style=flat-square)](https://happywanprompt.com/en)
+[![Agensi Agent Skill](https://img.shields.io/badge/Free%20Agent%20Skill-Agensi.io-D4FF00?style=flat-square&labelColor=050507)](https://www.agensi.io/skills/happywan-prompt-director-45s-70-ref-ai-video-architect)
 [![Global Access](https://img.shields.io/badge/Guide-Use%20Outside%20China-0A84FF?style=flat-square)](https://tryhappywan.app/en/how-to-use-happywan)
-[![Benchmarks](https://img.shields.io/badge/Benchmarks-9%20Model%20Comparisons-16A34A?style=flat-square)](https://tryhappywan.app/en/happywan-vs/seedance-2-5)
+[![Benchmarks](https://img.shields.io/badge/Benchmarks-10%20Model%20Comparisons-16A34A?style=flat-square)](https://tryhappywan.app/en/happywan-vs/seedance-2-5)
 
 A curated, community-maintained collection of production-tested **45-second multi-shot prompt templates**, **70 omni-modal reference (`@Image` / `@Video` / `@Audio`) recipes**, **camera/lighting modifiers**, and **global access guides** for **Alibaba HappyWan (Wan 4.0)**.
 
@@ -13,10 +14,12 @@ A curated, community-maintained collection of production-tested **45-second mult
 
 | Tool | What It Does | Live URL |
 |---|---|---|
-| **HappyWan Prompt Grader & Auto-Upgrader** | Paste any 1-line prompt → scores 0–100 across 6 anti-drift rules and rewrites into a 3-act 15s–45s director script | [happywanprompt.com/en/grader](https://happywanprompt.com/en/grader) ([中文版](https://happywanprompt.com/zh/grader)) |
-| **Live Prompt Fine-Tuning Workbench** | Swap subjects, settings, camera choreography, lighting, and guardrails with live diff & JSON export | [happywanprompt.com/en](https://happywanprompt.com/en) ([中文版](https://happywanprompt.com/zh)) |
+| **HappyWan Prompt Grader & Auto-Upgrader** | Paste any 1-line prompt → scores 0–100 across 6 anti-drift rules, compare 4 Grade-A 100/100 benchmarks, and rewrite into a 3-act 15s–45s script | [EN](https://happywanprompt.com/en/grader) · [中文](https://happywanprompt.com/zh/grader) · [日本語](https://happywanprompt.com/ja/grader) · [한국어](https://happywanprompt.com/ko/grader) |
+| **Live Prompt Fine-Tuning Workbench** | Swap subjects, settings, camera choreography, lighting, and guardrails with live diff & JSON export | [happywanprompt.com/en](https://happywanprompt.com/en) ([中文](https://happywanprompt.com/zh) · [日本語](https://happywanprompt.com/ja) · [한국어](https://happywanprompt.com/ko)) |
+| **Free AI Agent Skill (`SKILL.md` on Agensi)** | Install directly into Claude Code, Cursor, Codex, or Gemini CLI to generate & grade 45s HappyWan scripts automatically | [agensi.io/skills/happywan-prompt-director](https://www.agensi.io/skills/happywan-prompt-director-45s-70-ref-ai-video-architect) |
 | **42-Item Camera & Realism Keyword Bank** | Click-to-bundle tested focal lengths, directional lighting, fabric/skin physics & foley cues | [happywanprompt.com/en/modifiers](https://happywanprompt.com/en/modifiers) |
-| **24 Official-Style 45s Showcase & Pricing Calculator** | Hover-to-play 24 real 15s–45s HappyWan demos with native AI audio, instant search, 15s/30s/45s filters & 480P/720P/1080P budget estimator | [tryhappywan.app/en](https://tryhappywan.app/en) ([Pricing](https://tryhappywan.app/en/happywan-pricing)) |
+| **25 Official-Style 45s Showcase & Pricing Calculator** | Hover-to-play 25 real 15s–45s HappyWan demos with native AI audio, instant search, 15s/30s/45s filters & 480P/720P/1080P budget estimator | [tryhappywan.app/en](https://tryhappywan.app/en) ([Pricing](https://tryhappywan.app/en/happywan-pricing)) |
+| **Manga Storyboard → 45s Anime & HappyWan Prime Guides** | Live split-screen 45s manga-to-anime workflow + `happywan` vs `happywan-prime` 480P→1080P pipeline | [Manga→Anime 45s](https://tryhappywan.app/en/use-cases/manga-to-anime-45s) · [Prime vs Standard](https://tryhappywan.app/en/use-cases/happywan-prime-vs-standard) |
 | **How to Use HappyWan Outside China** | Step-by-step guide to running Wan / HappyWan workflows globally without a Chinese phone number | [tryhappywan.app/en/use-cases/use-happywan-outside-china](https://tryhappywan.app/en/use-cases/use-happywan-outside-china) ([Quick Guide](https://tryhappywan.app/en/how-to-use-happywan)) |
 
 ---
@@ -81,10 +84,11 @@ All 24 real official & public showcase videos (`15s / 30s / 45s`, hover-to-play 
 | **Playing Card to Cyber-Neon Supercar** | 15s | 16:9 | Pre-vis motion-referenced showroom transformation | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/card-to-supercar-transform-15s) |
 | **Color-Shifting Leather Fringe Handbag** | 15s | 9:16 | Fixed one-take luxury tabletop ad with playful physics | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/color-shift-fringe-bag-15s) |
 
-### Anime & Stylized VFX (5)
+### Anime & Stylized VFX (6)
 
 | Template | Duration | Ratio | Key Technique | Video & Full Prompt |
 |---|---|---|---|---|
+| **Manga Storyboard to 45s Sakuga Anime Battle** | 45s | 16:9 | 2 color turnarounds + 12 B&W 3-panel strips, 00:40 monochrome impact frame | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/manga-storyboard-sakuga-45s) |
 | **Arcane-Style Rain Bridge Brawler Duel** | 45s | 16:9 | Fortiche 3D+2D hand-painted gouache, kinetic strikes & impact frames | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/arcane-rain-brawl-45s) |
 | **Digital Life & Human Memory** | 45s | 16:9 | Feature-film PBR 3D robot animation across 12 locked assets | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/digital-life-anime-45s) |
 | **Silver Kitten's 5-Style Storybook Odyssey** | 45s | 16:9 | Stop-motion → watercolor → 16-bit pixel → ink → papercraft | [Watch & Copy →](https://tryhappywan.app/en/happywan-prompts/silver-kitten-adventure-45s) |
