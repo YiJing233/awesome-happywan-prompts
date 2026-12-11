@@ -8,7 +8,7 @@
 [![Machine Readable](https://img.shields.io/badge/JSON-prompts.json-16A34A?style=flat-square)](prompts.json)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-141413?style=flat-square)](LICENSE)
 
-A field-tested open-source playbook and prompt library for **Alibaba HappyWan (Wan 4.0 / Black Falcon)**: **4 deep-dive best-practice guides** (audio/dialogue syntax, 45s prop routing, 70-reference manifests, mode pitfalls, and credit-saving workflows), **25 structured 15s–45s prompt breakdowns** (`prompts/*.md` + [`prompts.json`](prompts.json)), and free browser/agent tools.
+A field-tested open-source playbook and prompt library for **Alibaba HappyWan (Wan 4.0 / Black Falcon)**: **5 deep-dive best-practice guides** (audio/dialogue syntax, 45s prop routing, 70-reference manifests, mode pitfalls, API HTTP 400 debugging, and credit-saving workflows), **25 structured 15s–45s prompt breakdowns** (`prompts/*.md` + [`prompts.json`](prompts.json)), and free browser/agent tools.
 
 <table>
   <tr>
@@ -56,6 +56,7 @@ Real community-tested engineering notes covering what actually prevents drift, l
 | **[02 · 45s Consistency, Cut Timestamps & Prop Routing](guides/02-45s-consistency-and-prop-routing.md)** | 6-block director architecture, explicit hard-cut timestamps, **single-camera-move-per-shot** rule, **prop routing** to stop teleporting objects, and surgical Edit fixes. |
 | **[03 · 70-Reference Manifests, Mode Pitfalls & Credit-Saving Pipeline](guides/03-70-reference-manifest-and-pitfalls.md)** | Positive + negative reference declarations (`owns` vs `ignore`), **4-mode mutual exclusion pitfalls** (`References` vs `Frames` vs `Edit` vs `Extend`), and the **480P → 1080P `happywan-prime`** workflow. |
 | **[04 · Manga Storyboard → 45s Sakuga Anime Workflow](guides/04-manga-to-anime-45s-workflow.md)** | Exact 14-asset stack (2 color turnarounds + 12 bubble-free 3-panel B&W strips), 24 hard cuts, 00:40 monochrome impact frame, and copy-paste master prompt. |
+| **[05 · API HTTP 400 Troubleshooting & Debugging Checklist](guides/05-api-error-400-and-troubleshooting.md)** | Fixes for the 6 most common DashScope / Higgsfield 400 errors (empty `[]` arrays, `Frames`+`References` clashes, 45s ref cap, workspace MaaS domain, non-direct media URLs). |
 
 ---
 

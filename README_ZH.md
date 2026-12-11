@@ -7,7 +7,7 @@
 [![Agensi Agent Skill](https://img.shields.io/badge/免费%20Agent%20Skill-Agensi.io-D4FF00?style=flat-square&labelColor=050507)](https://www.agensi.io/skills/happywan-prompt-director-45s-70-ref-ai-video-architect)
 [![结构化 JSON](https://img.shields.io/badge/JSON-prompts.json-16A34A?style=flat-square)](prompts.json)
 
-面向 **阿里 HappyWan（万相 Wan 4.0 / 海外盲测代号 Black Falcon）** 的开源实战指南与提示词库：沉淀 **4 篇深度避坑与最佳实践手册**（原生音频符号语法、45 秒防漂移与道具路由、70 素材正反声明、4 模式互斥避坑、480P→1080P 省钱工作流）、**25 套可复现 15s–45s 多镜头脚本**（[`prompts/`](prompts/) + [`prompts.json`](prompts.json)），以及免登录网页工具与 AI Agent Skill。
+面向 **阿里 HappyWan（万相 Wan 4.0 / 海外盲测代号 Black Falcon）** 的开源实战指南与提示词库：沉淀 **5 篇深度避坑与最佳实践手册**（原生音频符号语法、45 秒防漂移与道具路由、70 素材正反声明、4 模式互斥与 API 400 排错、480P→1080P 省钱工作流）、**25 套可复现 15s–45s 多镜头脚本**（[`prompts/`](prompts/) + [`prompts.json`](prompts.json)），以及免登录网页工具与 AI Agent Skill。
 
 <table>
   <tr>
@@ -44,6 +44,7 @@
 | **[02 · 45 秒一致性、硬切时间点与道具路由](guides/02-45s-consistency-and-prop-routing.md)** | 6 段式导演脚本骨架、**每镜头只给 1 个主运镜**法则、用**道具路由（Prop Routing）**杜绝瓶子/道具后半段瞬移，以及用时间戳 `Edit` 局部修补不整段重抽。 |
 | **[03 · 70 参考素材正反声明与 4 模式互斥避坑](guides/03-70-reference-manifest-and-pitfalls.md)** | 参考素材必须同时声明“用什么 + 忽略什么”、`References` / `Frames` / `Edit` / `Extend` 4 大模式互斥红线，以及 **480P 10s (`happywan-prime`) 打样 → 1080P 45s 出终版** 的省钱流水线。 |
 | **[04 · 黑白漫画分镜 → 45 秒热血番作画完整工作流](guides/04-manga-to-anime-45s-workflow.md)** | 2 张彩色三视图锁色 + 12 张去气泡三格黑白分镜条、24 镜硬切、00:40 黑白 Impact Frame 冲击帧与日配原声完整蓝图。 |
+| **[05 · HappyWan API HTTP 400 排错与参数避坑清单](guides/05-api-error-400-and-troubleshooting.md)** | 覆盖 DashScope / Higgsfield 接口 6 大高频 400 报错（传空数组 `[]`、`Frames`+`References` 冲突、参考视频总时长超 45s、Workspace 域名错、非直链媒体 URL）。 |
 
 ---
 
