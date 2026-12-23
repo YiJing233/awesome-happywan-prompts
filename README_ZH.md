@@ -72,7 +72,7 @@
 |---|---|---|
 | **HappyWan 提示词评分与自动改写器** | 粘贴任意草稿 → 按 6 条防漂移规则打 0–100 分，内置 4 个 A 级 100 分真实标杆与一键三幕式重写 | [中文](https://happywanprompt.com/zh/grader) · [EN](https://happywanprompt.com/en/grader) · [日本語](https://happywanprompt.com/ja/grader) · [한국어](https://happywanprompt.com/ko/grader) |
 | **实时提示词微调工作台** | 可视化替换主体、镜头、光影与防漂移约束，实时查看 diff 并导出 JSON | [happywanprompt.com/zh](https://happywanprompt.com/zh) |
-| **免费 AI Agent Skill（Agensi）** | 一键装进 Claude Code / Cursor / Codex / Gemini CLI，自动帮你写并审 45 秒 HappyWan 分镜脚本 | [agensi.io/skills/happywan-prompt-director](https://www.agensi.io/skills/happywan-prompt-director-45s-70-ref-ai-video-architect) |
+| **免费 AI Agent Skill（Agensi 双技能）** | 一键装进 Claude Code / Cursor / Codex / Gemini CLI，自动帮你写并审 HappyWan 45 秒与 Seedance 2.5/2.6 分镜脚本 | [HappyWan Skill](https://www.agensi.io/skills/happywan-prompt-director-45s-70-ref-ai-video-architect) · [Seedance 2.5/2.6 Skill](https://www.agensi.io/skills/seedance-2-5-2-6-prompt-director-4k-multi-shot-architect) |
 | **25 套带原声实测成片库 & 成本计算器** | 悬停即播 25 条真实 15s–45s 带原声成片，支持关键词检索、`15s/30s/45s` 筛选及 480P/720P/1080P 费用测算 | [tryhappywan.app/zh](https://tryhappywan.app/zh) · [价格计算器](https://tryhappywan.app/zh/happywan-pricing) |
 | **热门专题与海外免国内手机接入指南** | 漫画转 45 秒动画实测、`happywan-prime` vs 标准版对比、海外无国内手机号实操路径 | [漫画转动画](https://tryhappywan.app/zh/use-cases/manga-to-anime-45s) · [Prime 对比](https://tryhappywan.app/zh/use-cases/happywan-prime-vs-standard) · [海外使用指南](https://tryhappywan.app/zh/use-cases/use-happywan-outside-china) |
 
